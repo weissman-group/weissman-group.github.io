@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { SiteFooter, SiteHeader } from "./site-components";
 import "./globals.css";
+import "./site-typography.css";
 
 const siteOrigin =
   process.env.NEXT_PUBLIC_SITE_ORIGIN ?? "https://weissman-group.github.io";
