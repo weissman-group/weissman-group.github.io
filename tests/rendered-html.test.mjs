@@ -249,7 +249,7 @@ test("publishes the hosted KSG preprint and citation", async () => {
     /A Poisson Transition and Bias Law for KSG Mutual-Information Estimation/,
   );
   assert.match(html, /Abhiram Gorle and Tsachy Weissman/);
-  assert.match(html, /Preprint · October 2026/);
+  assert.match(html, /Preprint<\/cite>, <!-- -->Oct\. 2026/);
   assert.match(
     html,
     /href="\/papers\/gorle-weissman-ksg-poisson-transition-2026\.pdf"/,
@@ -267,7 +267,7 @@ test("renders the latest arXiv publication", async () => {
     html,
     /Information, Estimation, and Prediction for Discrete Memoryless Channels via Poissonization/,
   );
-  assert.match(html, /arXiv:2610\.27737/);
+  assert.match(html.replace(/<!--.*?-->/g, ""), /arXiv:2610\.27737/);
   assert.match(html, /href="https:\/\/arxiv\.org\/abs\/2610\.27737"/);
 });
 

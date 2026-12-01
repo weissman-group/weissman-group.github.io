@@ -1,0 +1,238 @@
+/* A compact bibliography, not a collection of paper cards. */
+.publications-page .page-hero {
+  padding-top: 40px;
+  padding-bottom: 28px;
+}
+
+.publications-page .hero-grid {
+  display: block;
+}
+
+.publications-page .hero-grid h1 {
+  margin: 0 0 12px;
+}
+
+.publications-page .hero-abstract {
+  padding: 0;
+  border: 0;
+}
+
+#main-content.publications-page .hero-abstract p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.publications-page .bibliography {
+  padding-top: 32px;
+  padding-bottom: 64px;
+}
+
+.bibliography-search {
+  display: grid;
+  grid-template-columns: minmax(0, 560px) 150px auto;
+  align-items: end;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.bibliography-search label {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.bibliography-search :is(input, select) {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 9px 12px;
+  border: 1px solid var(--hairline);
+  border-radius: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font: inherit;
+}
+
+#main-content .bibliography-count {
+  margin: 0 0 9px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.bibliography-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.bibliography-tools nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+
+.bibliography-tools a {
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+
+#main-content .bibliography-equal {
+  margin: 15px 0 28px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.bibliography-year {
+  padding: 24px 0 28px;
+  border-top: 1px solid var(--hairline);
+}
+
+#main-content .bibliography-year h2 {
+  margin: 0 0 22px;
+  scroll-margin-top: 110px;
+}
+
+.bibliography-list {
+  max-width: 1140px;
+  margin: 0;
+  padding-left: 1.75em;
+  list-style: decimal;
+}
+
+.bibliography-entry {
+  padding-left: 0.35em;
+  overflow-wrap: anywhere;
+  scroll-margin-top: 110px;
+}
+
+.bibliography-entry + .bibliography-entry {
+  margin-top: 20px;
+}
+
+.bibliography-entry::marker {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+#main-content .bibliography-entry p {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: 28px;
+}
+
+.bibliography-entry .citation-title {
+  color: var(--cardinal);
+  font-weight: 500;
+  text-decoration: none;
+  text-underline-offset: 3px;
+}
+
+.bibliography-entry .citation-title:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+.bibliography-entry cite {
+  font-style: italic;
+}
+
+.citation-links {
+  font-size: 16px;
+}
+
+.citation-links > * + * {
+  margin-left: 8px;
+}
+
+.citation-links a {
+  color: var(--cardinal);
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.citation-links a:hover {
+  text-decoration: underline;
+}
+
+.citation-note {
+  color: var(--muted);
+}
+
+.citation-version-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin-top: 4px;
+}
+
+.citation-version-links > * + * {
+  margin-left: 0;
+}
+
+.bibliography :is(a, input, select):focus-visible {
+  outline: 2px solid var(--cardinal);
+  outline-offset: 4px;
+}
+
+.bibliography-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--hairline);
+}
+
+#main-content .bibliography-footer p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+@media (max-width: 700px) {
+  .bibliography-search {
+    grid-template-columns: minmax(0, 1fr) 125px;
+    gap: 12px;
+  }
+
+  #main-content .bibliography-count {
+    grid-column: 1 / -1;
+    margin: 0;
+  }
+
+  .bibliography-tools {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .bibliography-list {
+    padding-left: 1.4em;
+  }
+
+  .bibliography-entry {
+    padding-left: 0.1em;
+  }
+
+  .bibliography-entry + .bibliography-entry {
+    margin-top: 22px;
+  }
+}
+
+@media (max-width: 360px) {
+  .bibliography-search {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

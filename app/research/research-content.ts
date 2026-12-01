@@ -10,7 +10,11 @@ function reference(href: string, label = "Paper", title?: string): ResearchRefer
   return {
     href,
     label,
-    publication: publications.find((paper) => title ? paper.title === title : paper.href === href),
+    publication: publications.find((paper) =>
+      (title && paper.title === title) || paper.href === href ||
+      (paper.arxiv && href === `https://arxiv.org/abs/${paper.arxiv}`) ||
+      (paper.doi && href.toLowerCase() === `https://doi.org/${paper.doi}`.toLowerCase())
+    ),
   };
 }
 

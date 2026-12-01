@@ -1,0 +1,1589 @@
+[
+  {
+    "id": "deng-2026-2611-07506",
+    "title": "Memory Fit: Architectural Support for Page Placement by Learning Models of Good Behavior",
+    "authors": [
+      "Chun Deng",
+      "Hui Sub Shim",
+      "Evan Laufer",
+      "Anna Eaton",
+      "David Tennenhouse",
+      "Tsachy Weissman",
+      "Philip Levis"
+    ],
+    "venue": "Preprint",
+    "year": 2026,
+    "type": "preprint",
+    "href": "https://arxiv.org/abs/2611.07506",
+    "arxiv": "2611.07506",
+    "sources": [
+      "https://arxiv.org/abs/2611.07506"
+    ],
+    "date": "2026-11-05",
+    "dateBasis": "preprint",
+    "dateSource": "https://arxiv.org/abs/2611.07506"
+  },
+  {
+    "id": "song-2026-theperformanceofcompressionbaseddenoisers",
+    "title": "The Performance of Compression-Based Denoisers",
+    "authors": [
+      "Dan Song",
+      "Ayfer Özgür",
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE Transactions on Information Theory",
+    "year": 2026,
+    "type": "journal",
+    "href": "https://doi.org/10.1109/tit.2026.3726851",
+    "doi": "10.1109/tit.2026.3726851",
+    "volume": "72",
+    "issue": "11",
+    "pages": "8955–8968",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/tit.2026.3726851",
+      "https://doi.org/10.1109/tit.2026.3726851",
+      "https://arxiv.org/abs/2512.14539"
+    ],
+    "arxiv": "2512.14539",
+    "date": "2026-11",
+    "dateBasis": "journal",
+    "dateSource": "https://api.crossref.org/works/10.1109/tit.2026.3726851"
+  },
+  {
+    "id": "gorle-2026-2610-37941",
+    "title": "A Poisson Transition and Bias Law for KSG Mutual-Information Estimation",
+    "authors": [
+      "Abhiram Gorle",
+      "Tsachy Weissman"
+    ],
+    "venue": "Preprint",
+    "year": 2026,
+    "type": "preprint",
+    "href": "/papers/gorle-weissman-ksg-poisson-transition-2026.pdf",
+    "version": "v1",
+    "relatedVersions": [
+      {
+        "version": "v2",
+        "label": "arXiv (updated)",
+        "href": "https://arxiv.org/abs/2610.37941",
+        "arxiv": "2610.37941",
+        "bib": "/papers/gorle-weissman-ksg-poisson-transition-2026-v2.bib",
+        "date": "2026-10-27"
+      }
+    ],
+    "sources": [
+      "https://weissman-group.github.io/papers/gorle-weissman-ksg-poisson-transition-2026.pdf",
+      "https://arxiv.org/abs/2610.37941"
+    ],
+    "bib": "/papers/gorle-weissman-ksg-poisson-transition-2026.bib",
+    "month": "Oct.",
+    "date": "2026-10",
+    "dateBasis": "preprint",
+    "dateSource": "https://weissman-group.github.io/papers/gorle-weissman-ksg-poisson-transition-2026.bib"
+  },
+  {
+    "id": "ochoa-2026-introduction",
+    "title": "Introduction",
+    "authors": [
+      "Idoia Ochoa",
+      "Tsachy Weissman"
+    ],
+    "venue": "Genomic Data Compression and Processing",
+    "year": 2026,
+    "type": "chapter",
+    "href": "https://doi.org/10.1142/9789819833696_0001",
+    "doi": "10.1142/9789819833696_0001",
+    "pages": "1–4",
+    "publisher": "World Scientific",
+    "editors": [
+      "Idoia Ochoa",
+      "Tsachy Weissman"
+    ],
+    "sources": [
+      "https://api.crossref.org/works/10.1142/9789819833696_0001",
+      "https://doi.org/10.1142/9789819833696_0001"
+    ],
+    "date": "2026-10-26",
+    "dateBasis": "publication",
+    "dateSource": "https://api.crossref.org/works/10.1142/9789819833696_0001"
+  },
+  {
+    "id": "omri-2026-losslesscompressionforgenomicdataclassificatio",
+    "title": "Lossless Compression for Genomic Data Classification",
+    "authors": [
+      "Yasmine Omri",
+      "Naomi Sagan",
+      "Eugene Min",
+      "Heewoong Choi",
+      "Taesup Moon",
+      "Tsachy Weissman"
+    ],
+    "venue": "Genomic Data Compression and Processing",
+    "year": 2026,
+    "type": "chapter",
+    "href": "https://doi.org/10.1142/9789819833696_0010",
+    "doi": "10.1142/9789819833696_0010",
+    "pages": "243–284",
+    "publisher": "World Scientific",
+    "editors": [
+      "Idoia Ochoa",
+      "Tsachy Weissman"
+    ],
+    "sources": [
+      "https://api.crossref.org/works/10.1142/9789819833696_0010",
+      "https://doi.org/10.1142/9789819833696_0010"
+    ],
+    "date": "2026-10-26",
+    "dateBasis": "publication",
+    "dateSource": "https://api.crossref.org/works/10.1142/9789819833696_0010"
+  },
+  {
+    "id": "ho-2026-courtade-kumar",
+    "title": "A Bit, Too Many Proofs? Our Journey Through the Courtade–Kumar Conjecture",
+    "authors": [
+      "Matthew Ho",
+      "Abhiram Gorle",
+      "Tsachy Weissman"
+    ],
+    "venue": "Research blog",
+    "year": 2026,
+    "type": "blog",
+    "href": "/ck/",
+    "note": "Open Problems in Information Theory",
+    "sources": [
+      "https://weissman-group.github.io/ck/"
+    ],
+    "date": "2026-10-23",
+    "dateBasis": "publication",
+    "dateSource": "https://weissman-group.github.io/ck/blog.html"
+  },
+  {
+    "id": "gorle-2026-2610-27737",
+    "title": "Information, Estimation, and Prediction for Discrete Memoryless Channels via Poissonization",
+    "authors": [
+      "Abhiram Gorle",
+      "Tsachy Weissman"
+    ],
+    "venue": "Preprint",
+    "year": 2026,
+    "type": "preprint",
+    "href": "https://arxiv.org/abs/2610.27737",
+    "arxiv": "2610.27737",
+    "sources": [
+      "https://arxiv.org/abs/2610.27737"
+    ],
+    "month": "Oct.",
+    "date": "2026-10-20",
+    "dateBasis": "preprint",
+    "dateSource": "https://arxiv.org/abs/2610.27737"
+  },
+  {
+    "id": "gupta-2026-2610-07209",
+    "title": "Forecasting the Growth of Social Media Information Cascades: Towards Human-in-the-Loop Misinformation Triage",
+    "authors": [
+      "Ansh Gupta",
+      "Abhiram Gorle",
+      "Aayush Rajesh",
+      "Tsachy Weissman"
+    ],
+    "venue": "Preprint",
+    "year": 2026,
+    "type": "preprint",
+    "href": "https://arxiv.org/abs/2610.07209",
+    "arxiv": "2610.07209",
+    "sources": [
+      "https://arxiv.org/abs/2610.07209"
+    ],
+    "date": "2026-10-05",
+    "dateBasis": "preprint",
+    "dateSource": "https://arxiv.org/abs/2610.07209"
+  },
+  {
+    "id": "omri-2026-agentmemorycharacterizationandsystemimplicatio",
+    "title": "Agent Memory: Characterization and System Implications of Stateful Long-Horizon Workloads",
+    "authors": [
+      "Yasmine Omri",
+      "Ziyu Gan",
+      "Zachary Broveak",
+      "Robin Geens",
+      "Zexue He",
+      "Alex Pentland",
+      "Marian Verhelst",
+      "Tsachy Weissman",
+      "Thierry Tambe"
+    ],
+    "venue": "IEEE International Symposium on Workload Characterization (IISWC)",
+    "year": 2026,
+    "type": "conference",
+    "href": "https://doi.org/10.1109/iiswc71020.2026.00040",
+    "doi": "10.1109/iiswc71020.2026.00040",
+    "pages": "363–376",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/iiswc71020.2026.00040",
+      "https://doi.org/10.1109/iiswc71020.2026.00040",
+      "https://arxiv.org/abs/2606.06448"
+    ],
+    "arxiv": "2606.06448",
+    "date": "2026-09-27",
+    "dateBasis": "conference",
+    "dateSource": "https://iiswc.org/iiswc2026/"
+  },
+  {
+    "id": "erdogan-2026-aninformationtheoreticperspectiveonllmtokenize",
+    "title": "An Information-Theoretic Perspective on LLM Tokenizers",
+    "authors": [
+      "Mete Erdogan",
+      "Abhiram Gorle",
+      "Shubham Chandak",
+      "Mert Pilanci",
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE International Symposium on Information Theory (ISIT)",
+    "year": 2026,
+    "type": "conference",
+    "href": "https://doi.org/10.1109/isit62367.2026.11653797",
+    "doi": "10.1109/isit62367.2026.11653797",
+    "pages": "1–6",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/isit62367.2026.11653797",
+      "https://doi.org/10.1109/isit62367.2026.11653797",
+      "https://arxiv.org/abs/2601.09039"
+    ],
+    "arxiv": "2601.09039",
+    "date": "2026-06-28",
+    "dateBasis": "conference",
+    "dateSource": "https://2026.ieee-isit.org/home/",
+    "equalContribution": [
+      "Mete Erdogan",
+      "Abhiram Gorle"
+    ]
+  },
+  {
+    "id": "sagan-2026-thelz78sourceanditsapplicationtoevaluatinginco",
+    "title": "The LZ78 Source and its Application to Evaluating In-Context Learning",
+    "authors": [
+      "Naomi Sagan",
+      "Amir Dembo",
+      "Matthew Ho",
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE International Symposium on Information Theory (ISIT)",
+    "year": 2026,
+    "type": "conference",
+    "href": "https://doi.org/10.1109/isit62367.2026.11654132",
+    "doi": "10.1109/isit62367.2026.11654132",
+    "pages": "1–6",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/isit62367.2026.11654132",
+      "https://doi.org/10.1109/isit62367.2026.11654132"
+    ],
+    "date": "2026-06-28",
+    "dateBasis": "conference",
+    "dateSource": "https://2026.ieee-isit.org/home/"
+  },
+  {
+    "id": "omri-2026-gaussianvision",
+    "title": "GaussianVision: Vision-Language Alignment from Compressed Image Representations using 2D Gaussian Splatting",
+    "authors": [
+      "Yasmine Omri",
+      "Connor Ding",
+      "Tsachy Weissman",
+      "Thierry Tambe"
+    ],
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "year": 2026,
+    "type": "conference",
+    "pages": "14926–14935",
+    "href": "https://openaccess.thecvf.com/content/CVPR2026/html/Omri_GaussianVision_Vision-Language_Alignment_from_Compressed_Image_Representations_using_2D_Gaussian_CVPR_2026_paper.html",
+    "arxiv": "2509.22615",
+    "note": "Highlight",
+    "sources": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Omri_GaussianVision_Vision-Language_Alignment_from_Compressed_Image_Representations_using_2D_Gaussian_CVPR_2026_paper.html",
+      "https://arxiv.org/abs/2509.22615"
+    ],
+    "date": "2026-06-03",
+    "dateBasis": "conference",
+    "dateSource": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+  },
+  {
+    "id": "ochoa-2026-genomicdatacompressionandprocessing",
+    "title": "Genomic Data Compression and Processing",
+    "authors": [
+      "Idoia Ochoa",
+      "Tsachy Weissman"
+    ],
+    "venue": "World Scientific",
+    "year": 2026,
+    "type": "book",
+    "href": "https://doi.org/10.1142/14895",
+    "doi": "10.1142/14895",
+    "authorRole": "editors",
+    "publisher": "World Scientific",
+    "sources": [
+      "https://api.crossref.org/works/10.1142/14895",
+      "https://doi.org/10.1142/14895"
+    ],
+    "date": "2026-05-26",
+    "dateBasis": "publication",
+    "dateSource": "https://api.crossref.org/works/10.1142/14895"
+  },
+  {
+    "id": "tor-2026-compressiondetectschangesinspikingneuraldatafr",
+    "title": "Compression detects changes in spiking neural data from cortical lesions",
+    "authors": [
+      "Alice Tor",
+      "Yuxin Wu",
+      "Stephen E. Clarke",
+      "Lisa Yamada",
+      "Tsachy Weissman",
+      "Paul Nuyujukian",
+      "Brain Interfacing Laboratory"
+    ],
+    "venue": "Journal of Neural Engineering",
+    "year": 2026,
+    "type": "journal",
+    "href": "https://doi.org/10.1088/1741-2552/ae555b",
+    "doi": "10.1088/1741-2552/ae555b",
+    "volume": "23",
+    "issue": "3",
+    "pages": "036004",
+    "corporateAuthors": [
+      "Brain Interfacing Laboratory"
+    ],
+    "sources": [
+      "https://api.crossref.org/works/10.1088/1741-2552/ae555b",
+      "https://doi.org/10.1088/1741-2552/ae555b"
+    ],
+    "date": "2026-05-05",
+    "dateBasis": "journal",
+    "dateSource": "https://api.crossref.org/works/10.1088/1741-2552/ae555b"
+  },
+  {
+    "id": "gorle-2026-compressionmeetssamplinglz78spaforefficientsym",
+    "title": "Compression meets Sampling: LZ78-SPA for Efficient Symbolic Music Generation",
+    "authors": [
+      "Abhiram Gorle",
+      "Connor Ding",
+      "Sagnik Bhattacharya",
+      "Amit Kumar Singh Yadav",
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "year": 2026,
+    "type": "conference",
+    "href": "https://doi.org/10.1109/icassp55912.2026.11461505",
+    "doi": "10.1109/icassp55912.2026.11461505",
+    "pages": "14802–14806",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/icassp55912.2026.11461505",
+      "https://doi.org/10.1109/icassp55912.2026.11461505"
+    ],
+    "date": "2026-05-03",
+    "dateBasis": "conference",
+    "dateSource": "https://api.crossref.org/works/10.1109/icassp55912.2026.11461505"
+  },
+  {
+    "id": "yan-2026-aframeworkforcompressiveonchipactionpotentialr",
+    "title": "A Framework for Compressive On-Chip Action Potential Recording",
+    "authors": [
+      "Pumiao Yan",
+      "Dante G. Muratore",
+      "E. J. Chichilnisky",
+      "Boris Murmann",
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE Transactions on Biomedical Engineering",
+    "year": 2026,
+    "type": "journal",
+    "href": "https://doi.org/10.1109/tbme.2025.3615514",
+    "doi": "10.1109/tbme.2025.3615514",
+    "volume": "73",
+    "issue": "5",
+    "pages": "1794–1804",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/tbme.2025.3615514",
+      "https://doi.org/10.1109/tbme.2025.3615514"
+    ],
+    "date": "2026-05",
+    "dateBasis": "journal",
+    "dateSource": "https://api.crossref.org/works/10.1109/tbme.2025.3615514"
+  },
+  {
+    "id": "sagan-2026-afamilyoflz78baseduniversalsequentialprobabili",
+    "title": "A Family of LZ78-Based Universal Sequential Probability Assignments",
+    "authors": [
+      "Naomi Sagan",
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE Transactions on Information Theory",
+    "year": 2026,
+    "type": "journal",
+    "href": "https://doi.org/10.1109/tit.2025.3645223",
+    "doi": "10.1109/tit.2025.3645223",
+    "volume": "72",
+    "issue": "4",
+    "pages": "2557–2583",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/tit.2025.3645223",
+      "https://doi.org/10.1109/tit.2025.3645223",
+      "https://arxiv.org/abs/2410.06589"
+    ],
+    "arxiv": "2410.06589",
+    "date": "2026-04",
+    "dateBasis": "journal",
+    "dateSource": "https://api.crossref.org/works/10.1109/tit.2025.3645223"
+  },
+  {
+    "id": "omri-2026-genomicdataclassificationviauniversalcompressi",
+    "title": "Genomic Data Classification via Universal Compression",
+    "authors": [
+      "Yasmine Omri",
+      "Naomi Sagan",
+      "Eugene Min",
+      "Heewoong Choi",
+      "Taesup Moon",
+      "Tsachy Weissman"
+    ],
+    "venue": "Research Square",
+    "year": 2026,
+    "type": "preprint",
+    "href": "https://doi.org/10.21203/rs.3.rs-6363017/v2",
+    "doi": "10.21203/rs.3.rs-6363017/v2",
+    "sources": [
+      "https://api.crossref.org/works/10.21203/rs.3.rs-6363017/v2",
+      "https://doi.org/10.21203/rs.3.rs-6363017/v2"
+    ],
+    "date": "2026-03-03",
+    "dateBasis": "preprint",
+    "dateSource": "https://api.crossref.org/works/10.21203/rs.3.rs-6363017/v2"
+  },
+  {
+    "id": "ding-2026-informationcomputationtradeoffsinnonlineartran",
+    "title": "Information–computation trade-offs in nonlinear transforms",
+    "authors": [
+      "Connor Ding",
+      "Abhiram Gorle",
+      "Jiwon Jeong",
+      "Naomi Sagan",
+      "Tsachy Weissman"
+    ],
+    "venue": "Philosophical Transactions of the Royal Society A",
+    "year": 2026,
+    "type": "journal",
+    "href": "https://doi.org/10.1098/rsta.2024.0509",
+    "doi": "10.1098/rsta.2024.0509",
+    "volume": "384",
+    "issue": "2315",
+    "articleNumber": "20240509",
+    "sources": [
+      "https://api.crossref.org/works/10.1098/rsta.2024.0509",
+      "https://doi.org/10.1098/rsta.2024.0509",
+      "https://arxiv.org/abs/2506.15948"
+    ],
+    "arxiv": "2506.15948",
+    "date": "2026-02-26",
+    "dateBasis": "journal",
+    "dateSource": "https://api.crossref.org/works/10.1098/rsta.2024.0509",
+    "equalContribution": [
+      "Connor Ding",
+      "Abhiram Gorle",
+      "Jiwon Jeong",
+      "Naomi Sagan"
+    ]
+  },
+  {
+    "id": "yan-2026-universaldiscretefilteringwithlookaheadordelay",
+    "title": "Universal Discrete Filtering With Lookahead or Delay",
+    "authors": [
+      "Pumiao Yan",
+      "Jiwon Jeong",
+      "Naomi Sagan",
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE Transactions on Information Theory",
+    "year": 2026,
+    "type": "journal",
+    "href": "https://doi.org/10.1109/tit.2025.3633236",
+    "doi": "10.1109/tit.2025.3633236",
+    "volume": "72",
+    "issue": "1",
+    "pages": "791–809",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/tit.2025.3633236",
+      "https://doi.org/10.1109/tit.2025.3633236",
+      "https://arxiv.org/abs/2501.10609"
+    ],
+    "arxiv": "2501.10609",
+    "date": "2026-01",
+    "dateBasis": "journal",
+    "dateSource": "https://api.crossref.org/works/10.1109/tit.2025.3633236"
+  },
+  {
+    "id": "sagan-2026-thelz78sourcedefinitionentropicpropertiesandap",
+    "title": "The LZ78 Source Definition, Entropic Properties, and Application to In-Context Learning",
+    "authors": [
+      "Naomi Sagan",
+      "Amir Dembo",
+      "Matthew Ho",
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE Transactions on Information Theory",
+    "year": 2026,
+    "type": "journal",
+    "href": "https://doi.org/10.1109/tit.2026.3675598",
+    "doi": "10.1109/tit.2026.3675598",
+    "note": "Early access",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/tit.2026.3675598",
+      "https://doi.org/10.1109/tit.2026.3675598",
+      "https://arxiv.org/abs/2503.10574"
+    ],
+    "arxiv": "2503.10574",
+    "date": "2026",
+    "dateBasis": "journal",
+    "dateSource": "https://api.crossref.org/works/10.1109/tit.2026.3675598"
+  },
+  {
+    "id": "gorle-2025-multiturn-information-gain",
+    "title": "Quantifying Information Gain and Redundancy in Multi-Turn LLM Conversations",
+    "authors": [
+      "Abhiram Rao Gorle",
+      "Amit Kumar Singh Yadav",
+      "Tsachy Weissman"
+    ],
+    "venue": "First Workshop on Multi-Turn Interactions in Large Language Models (MTI-LLM), NeurIPS",
+    "year": 2025,
+    "type": "conference",
+    "href": "https://openreview.net/forum?id=5gpABTkcUJ",
+    "note": "Oral presentation",
+    "date": "2025-12-06",
+    "dateBasis": "conference",
+    "dateSource": "https://workshop-multi-turn-interaction.github.io/",
+    "sources": [
+      "https://openreview.net/forum?id=5gpABTkcUJ",
+      "https://openreview.net/pdf?id=5gpABTkcUJ",
+      "https://workshop-multi-turn-interaction.github.io/"
+    ]
+  },
+  {
+    "id": "bhattacharya-2025-itdpdminformationtheoreticdiscretepoissondiffu",
+    "title": "ItDPDM: Information-Theoretic Discrete Poisson Diffusion Model",
+    "authors": [
+      "Sagnik Bhattacharya",
+      "Abhiram Gorle",
+      "Ahsan Bilal",
+      "Connor Ding",
+      "Amit Kumar Singh Yadav",
+      "Tsachy Weissman"
+    ],
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
+    "year": 2025,
+    "type": "conference",
+    "href": "https://papers.nips.cc/paper_files/paper/2025/hash/1021014b8c5a9008fc245736a1b73d7e-Abstract-Conference.html",
+    "doi": "10.52202/085713-0364",
+    "volume": "38",
+    "pages": "12074–12129",
+    "sources": [
+      "https://api.crossref.org/works/10.52202/085713-0364",
+      "https://doi.org/10.52202/085713-0364",
+      "https://arxiv.org/abs/2505.05082"
+    ],
+    "arxiv": "2505.05082",
+    "equalContribution": [
+      "Sagnik Bhattacharya",
+      "Abhiram Gorle"
+    ],
+    "date": "2025-12-02",
+    "dateBasis": "conference",
+    "dateSource": "https://neurips.cc/Conferences/2025"
+  },
+  {
+    "id": "kang-2025-winfastorloseslowbalancingspeedandaccuracyinla",
+    "title": "Win Fast or Lose Slow: Balancing Speed and Accuracy in Latency-Sensitive Decisions of LLMs",
+    "authors": [
+      "Hao Kang",
+      "Qingru Zhang",
+      "Han Cai",
+      "Weiyuan Xu",
+      "Tushar Krishna",
+      "Yilun Du",
+      "Tsachy Weissman"
+    ],
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
+    "year": 2025,
+    "type": "conference",
+    "href": "https://papers.nips.cc/paper_files/paper/2025/hash/ddaec864ba433e8889ab08dcf5c26e55-Abstract-Conference.html",
+    "doi": "10.52202/085713-5044",
+    "volume": "38",
+    "pages": "167482–167504",
+    "sources": [
+      "https://api.crossref.org/works/10.52202/085713-5044",
+      "https://doi.org/10.52202/085713-5044",
+      "https://arxiv.org/abs/2505.19481"
+    ],
+    "arxiv": "2505.19481",
+    "code": "https://github.com/HaoKang-Timmy/LatencySensitiveBench",
+    "date": "2025-12-02",
+    "dateBasis": "conference",
+    "dateSource": "https://neurips.cc/Conferences/2025"
+  },
+  {
+    "id": "biswas-2025-2509-08984",
+    "title": "Quantum sensing with a spin ensemble in a two-dimensional material",
+    "authors": [
+      "Souvik Biswas",
+      "Giovanni Scuri",
+      "Noah Huffman",
+      "Eric I. Rosenthal",
+      "Ruotian Gong",
+      "Thomas Poirier",
+      "Xingyu Gao",
+      "Sumukh Vaidya",
+      "Abigail J. Stein",
+      "Tsachy Weissman",
+      "James H. Edgar",
+      "Tongcang Li",
+      "Chong Zu",
+      "Jelena Vučković",
+      "Joonhee Choi"
+    ],
+    "venue": "Preprint",
+    "year": 2025,
+    "type": "preprint",
+    "href": "https://arxiv.org/abs/2509.08984",
+    "arxiv": "2509.08984",
+    "sources": [
+      "https://arxiv.org/abs/2509.08984"
+    ],
+    "date": "2025-09-10",
+    "dateBasis": "preprint",
+    "dateSource": "https://arxiv.org/abs/2509.08984"
+  },
+  {
+    "id": "sagan-2025-afamilyoflz78baseduniversalsequentialprobabili",
+    "title": "A Family of LZ78-Based Universal Sequential Probability Assignments",
+    "authors": [
+      "Naomi Sagan",
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE International Symposium on Information Theory (ISIT)",
+    "year": 2025,
+    "type": "conference",
+    "href": "https://doi.org/10.1109/isit63088.2025.11195681",
+    "doi": "10.1109/isit63088.2025.11195681",
+    "pages": "1–6",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/isit63088.2025.11195681",
+      "https://doi.org/10.1109/isit63088.2025.11195681"
+    ],
+    "date": "2025-06-22",
+    "dateBasis": "conference",
+    "dateSource": "https://api.crossref.org/works/10.1109/isit63088.2025.11195681"
+  },
+  {
+    "id": "song-2025-amarkovpropertyofempiricaldistributionsandthep",
+    "title": "A Markov Property of Empirical Distributions and the Performance of Compression-Based Denoisers",
+    "authors": [
+      "Dan Song",
+      "Ayfer Özgür",
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE International Symposium on Information Theory (ISIT)",
+    "year": 2025,
+    "type": "conference",
+    "href": "https://doi.org/10.1109/isit63088.2025.11195706",
+    "doi": "10.1109/isit63088.2025.11195706",
+    "pages": "1–6",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/isit63088.2025.11195706",
+      "https://doi.org/10.1109/isit63088.2025.11195706"
+    ],
+    "date": "2025-06-22",
+    "dateBasis": "conference",
+    "dateSource": "https://api.crossref.org/works/10.1109/isit63088.2025.11195706"
+  },
+  {
+    "id": "ding-2025-lzmidicompressionbasedsymbolicmusicgeneration",
+    "title": "LZMidi: Compression-Based Symbolic Music Generation",
+    "authors": [
+      "Connor Ding",
+      "Abhiram Rao Gorle",
+      "Sagnik Bhattacharya",
+      "Divija Hasteer",
+      "Naomi Sagan",
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE International Symposium on Information Theory (ISIT)",
+    "year": 2025,
+    "type": "conference",
+    "href": "https://doi.org/10.1109/isit63088.2025.11195229",
+    "doi": "10.1109/isit63088.2025.11195229",
+    "pages": "1–6",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/isit63088.2025.11195229",
+      "https://doi.org/10.1109/isit63088.2025.11195229",
+      "https://arxiv.org/abs/2503.17654"
+    ],
+    "arxiv": "2503.17654",
+    "date": "2025-06-22",
+    "dateBasis": "conference",
+    "dateSource": "https://api.crossref.org/works/10.1109/isit63088.2025.11195229"
+  },
+  {
+    "id": "yan-2025-universaldiscretefilteringwithlookaheadanddela",
+    "title": "Universal Discrete Filtering with Lookahead and Delay",
+    "authors": [
+      "Pumiao Yan",
+      "Jiwon Jeong",
+      "Naomi Sagan",
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE International Symposium on Information Theory (ISIT)",
+    "year": 2025,
+    "type": "conference",
+    "href": "https://doi.org/10.1109/isit63088.2025.11195445",
+    "doi": "10.1109/isit63088.2025.11195445",
+    "pages": "1–6",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/isit63088.2025.11195445",
+      "https://doi.org/10.1109/isit63088.2025.11195445"
+    ],
+    "date": "2025-06-22",
+    "dateBasis": "conference",
+    "dateSource": "https://api.crossref.org/works/10.1109/isit63088.2025.11195445"
+  },
+  {
+    "id": "jeong-2025-majority-vote",
+    "title": "Majority Vote Compressed Sensing for Over-the-Air Histogram Estimation",
+    "authors": [
+      "Jiwon Jeong",
+      "Henrik Hellström",
+      "Ayfer Özgür",
+      "Viktoria Fodor",
+      "Carlo Fischione"
+    ],
+    "venue": "IEEE International Conference on Communications (ICC)",
+    "year": 2025,
+    "type": "conference",
+    "pages": "5742–5748",
+    "doi": "10.1109/ICC52391.2025.11160930",
+    "href": "https://doi.org/10.1109/ICC52391.2025.11160930",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/ICC52391.2025.11160930"
+    ],
+    "date": "2025-06-08",
+    "dateBasis": "conference",
+    "dateSource": "https://api.crossref.org/works/10.1109/ICC52391.2025.11160930"
+  },
+  {
+    "id": "han-2025-optimalnoregretlearninginrepeatedfirstpriceauc",
+    "title": "Optimal No-Regret Learning in Repeated First-Price Auctions",
+    "authors": [
+      "Yanjun Han",
+      "Tsachy Weissman",
+      "Zhengyuan Zhou"
+    ],
+    "venue": "Operations Research",
+    "year": 2025,
+    "type": "journal",
+    "href": "https://doi.org/10.1287/opre.2020.0282",
+    "doi": "10.1287/opre.2020.0282",
+    "volume": "73",
+    "issue": "1",
+    "pages": "209–238",
+    "sources": [
+      "https://api.crossref.org/works/10.1287/opre.2020.0282",
+      "https://doi.org/10.1287/opre.2020.0282"
+    ],
+    "date": "2025-01",
+    "dateBasis": "journal",
+    "dateSource": "https://api.crossref.org/works/10.1287/opre.2020.0282"
+  },
+  {
+    "id": "arikan-2024-semanticimagecompressionusingtextualtransforms",
+    "title": "Semantic Image Compression Using Textual Transforms",
+    "authors": [
+      "Lara Arikan",
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE International Symposium on Information Theory Workshops (ISIT-W)",
+    "year": 2024,
+    "type": "conference",
+    "href": "https://doi.org/10.1109/isit-w61686.2024.10591763",
+    "doi": "10.1109/isit-w61686.2024.10591763",
+    "pages": "1–6",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/isit-w61686.2024.10591763",
+      "https://doi.org/10.1109/isit-w61686.2024.10591763"
+    ],
+    "date": "2024-07-07",
+    "dateBasis": "conference",
+    "dateSource": "https://api.crossref.org/works/10.1109/isit-w61686.2024.10591763"
+  },
+  {
+    "id": "pernice-2024-mutualinformationupperboundsforuniforminputsth",
+    "title": "Mutual Information Upper Bounds for Uniform Inputs Through the Deletion Channel",
+    "authors": [
+      "Francisco Pernice",
+      "Berivan Isik",
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE Transactions on Information Theory",
+    "year": 2024,
+    "type": "journal",
+    "href": "https://doi.org/10.1109/tit.2024.3355841",
+    "doi": "10.1109/tit.2024.3355841",
+    "volume": "70",
+    "issue": "7",
+    "pages": "4599–4610",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/tit.2024.3355841",
+      "https://doi.org/10.1109/tit.2024.3355841",
+      "https://arxiv.org/abs/2210.07437"
+    ],
+    "arxiv": "2210.07437",
+    "date": "2024-07",
+    "dateBasis": "journal",
+    "dateSource": "https://api.crossref.org/works/10.1109/tit.2024.3355841"
+  },
+  {
+    "id": "panda-2024-2406-16797",
+    "title": "Lottery Ticket Adaptation: Mitigating Destructive Interference in LLMs",
+    "authors": [
+      "Ashwinee Panda",
+      "Berivan Isik",
+      "Xiangyu Qi",
+      "Sanmi Koyejo",
+      "Tsachy Weissman",
+      "Prateek Mittal"
+    ],
+    "venue": "Preprint",
+    "year": 2024,
+    "type": "preprint",
+    "href": "https://arxiv.org/abs/2406.16797",
+    "arxiv": "2406.16797",
+    "sources": [
+      "https://arxiv.org/abs/2406.16797"
+    ],
+    "date": "2024-06-24",
+    "dateBasis": "preprint",
+    "dateSource": "https://arxiv.org/abs/2406.16797"
+  },
+  {
+    "id": "hellstrom-2024-histogram",
+    "title": "Over-the-Air Histogram Estimation",
+    "authors": [
+      "Henrik Hellström",
+      "Jiwon Jeong",
+      "Wei-Ning Chen",
+      "Ayfer Özgür",
+      "Viktoria Fodor",
+      "Carlo Fischione"
+    ],
+    "venue": "IEEE International Conference on Communications (ICC)",
+    "year": 2024,
+    "type": "conference",
+    "pages": "4717–4722",
+    "doi": "10.1109/ICC51166.2024.10622573",
+    "href": "https://doi.org/10.1109/ICC51166.2024.10622573",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/ICC51166.2024.10622573"
+    ],
+    "date": "2024-06-09",
+    "dateBasis": "conference",
+    "dateSource": "https://api.crossref.org/works/10.1109/ICC51166.2024.10622573"
+  },
+  {
+    "id": "isik-2024-adaptive-compression",
+    "title": "Adaptive Compression in Federated Learning via Side Information",
+    "authors": [
+      "Berivan Isik",
+      "Francesco Pase",
+      "Deniz Gündüz",
+      "Sanmi Koyejo",
+      "Tsachy Weissman",
+      "Michele Zorzi"
+    ],
+    "venue": "Proceedings of the 27th International Conference on Artificial Intelligence and Statistics (AISTATS)",
+    "series": "Proceedings of Machine Learning Research",
+    "volume": "238",
+    "pages": "487–495",
+    "year": 2024,
+    "type": "conference",
+    "href": "https://proceedings.mlr.press/v238/isik24a.html",
+    "arxiv": "2306.12625",
+    "equalContribution": [
+      "Berivan Isik",
+      "Francesco Pase"
+    ],
+    "sources": [
+      "https://proceedings.mlr.press/v238/isik24a.html",
+      "https://arxiv.org/abs/2306.12625"
+    ],
+    "date": "2024-05-02",
+    "dateBasis": "conference",
+    "dateSource": "https://proceedings.mlr.press/v238/isik24a.html"
+  },
+  {
+    "id": "huffman-2024-2401-11088",
+    "title": "Lossy Compression for Schrödinger-style Quantum Simulations",
+    "authors": [
+      "Noah Huffman",
+      "Dmitri Pavlichin",
+      "Tsachy Weissman"
+    ],
+    "venue": "Preprint",
+    "year": 2024,
+    "type": "preprint",
+    "href": "https://arxiv.org/abs/2401.11088",
+    "arxiv": "2401.11088",
+    "sources": [
+      "https://arxiv.org/abs/2401.11088"
+    ],
+    "date": "2024-01-20",
+    "dateBasis": "preprint",
+    "dateSource": "https://arxiv.org/abs/2401.11088"
+  },
+  {
+    "id": "isik-2023-exactoptimalityofcommunicationprivacyutilitytr",
+    "title": "Exact Optimality of Communication-Privacy-Utility Tradeoffs in Distributed Mean Estimation",
+    "authors": [
+      "Berivan Isik",
+      "Wei-Ning Chen",
+      "Ayfer Özgür",
+      "Tsachy Weissman",
+      "Albert No"
+    ],
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
+    "year": 2023,
+    "type": "conference",
+    "href": "https://doi.org/10.52202/075280-1643",
+    "doi": "10.52202/075280-1643",
+    "volume": "36",
+    "pages": "37761–37785",
+    "sources": [
+      "https://api.crossref.org/works/10.52202/075280-1643",
+      "https://doi.org/10.52202/075280-1643",
+      "https://arxiv.org/abs/2306.04924"
+    ],
+    "arxiv": "2306.04924",
+    "date": "2023-12-10",
+    "dateBasis": "conference",
+    "dateSource": "https://neurips.cc/Conferences/2023/CallForPapers"
+  },
+  {
+    "id": "weissman-2023-towardtextualtransformcoding",
+    "title": "Toward Textual Transform Coding",
+    "authors": [
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE BITS the Information Theory Magazine",
+    "year": 2023,
+    "type": "journal",
+    "href": "https://doi.org/10.1109/mbits.2023.3339111",
+    "doi": "10.1109/mbits.2023.3339111",
+    "volume": "3",
+    "issue": "2",
+    "pages": "32–40",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/mbits.2023.3339111",
+      "https://doi.org/10.1109/mbits.2023.3339111",
+      "https://arxiv.org/abs/2305.01857"
+    ],
+    "arxiv": "2305.01857",
+    "date": "2023-06",
+    "dateBasis": "journal",
+    "dateSource": "https://api.crossref.org/works/10.1109/mbits.2023.3339111"
+  },
+  {
+    "id": "lau-2023-magneticdnarandomaccessmemorywithnanoporereado",
+    "title": "Magnetic DNA random access memory with nanopore readouts and exponentially-scaled combinatorial addressing",
+    "authors": [
+      "Billy Lau",
+      "Shubham Chandak",
+      "Sharmili Roy",
+      "Kedar Tatwawadi",
+      "Mary Wootters",
+      "Tsachy Weissman",
+      "Hanlee P. Ji"
+    ],
+    "venue": "Scientific Reports",
+    "year": 2023,
+    "type": "journal",
+    "href": "https://doi.org/10.1038/s41598-023-29575-z",
+    "doi": "10.1038/s41598-023-29575-z",
+    "volume": "13",
+    "issue": "1",
+    "articleNumber": "8514",
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41598-023-29575-z",
+      "https://doi.org/10.1038/s41598-023-29575-z"
+    ],
+    "date": "2023-05-25",
+    "dateBasis": "journal",
+    "dateSource": "https://api.crossref.org/works/10.1038/s41598-023-29575-z"
+  },
+  {
+    "id": "isik-2023-neuralnetworkcompressionfornoisystoragedevices",
+    "title": "Neural Network Compression for Noisy Storage Devices",
+    "authors": [
+      "Berivan Isik",
+      "Kristy Choi",
+      "Xin Zheng",
+      "Tsachy Weissman",
+      "Stefano Ermon",
+      "H.-S. Philip Wong",
+      "Armin Alaghi"
+    ],
+    "venue": "ACM Transactions on Embedded Computing Systems",
+    "year": 2023,
+    "type": "journal",
+    "href": "https://doi.org/10.1145/3588436",
+    "doi": "10.1145/3588436",
+    "volume": "22",
+    "issue": "3",
+    "pages": "1–29",
+    "sources": [
+      "https://api.crossref.org/works/10.1145/3588436",
+      "https://doi.org/10.1145/3588436",
+      "https://arxiv.org/abs/2102.07725"
+    ],
+    "arxiv": "2102.07725",
+    "articleNumber": "58",
+    "date": "2023-05-13",
+    "dateBasis": "journal",
+    "dateSource": "https://api.crossref.org/works/10.1145/3588436"
+  },
+  {
+    "id": "isik-2023-sparse-random-networks",
+    "title": "Sparse Random Networks for Communication-Efficient Federated Learning",
+    "authors": [
+      "Berivan Isik",
+      "Francesco Pase",
+      "Deniz Gündüz",
+      "Tsachy Weissman",
+      "Michele Zorzi"
+    ],
+    "venue": "International Conference on Learning Representations (ICLR)",
+    "year": 2023,
+    "type": "conference",
+    "href": "https://openreview.net/forum?id=k1FHgri5y3-",
+    "arxiv": "2209.15328",
+    "equalContribution": [
+      "Berivan Isik",
+      "Francesco Pase"
+    ],
+    "sources": [
+      "https://openreview.net/forum?id=k1FHgri5y3-",
+      "https://sites.google.com/view/berivanisik/",
+      "https://arxiv.org/abs/2209.15328"
+    ],
+    "date": "2023-05-01",
+    "dateBasis": "conference",
+    "dateSource": "https://iclr.cc/Conferences/2023"
+  },
+  {
+    "id": "barrett-2023-txt2vidwebwebbasedtexttovideovideoconferencing",
+    "title": "Txt2Vid-Web: Web-based, Text-to-Video, Video Conferencing Pipeline",
+    "authors": [
+      "Arjun Barrett",
+      "Laura Gomezjurado",
+      "Shuvam Mukherjee",
+      "Arz Bshara",
+      "Sahasrajit Sarmasarkar",
+      "Pulkit Tandon",
+      "Tsachy Weissman"
+    ],
+    "venue": "Data Compression Conference (DCC)",
+    "year": 2023,
+    "type": "conference",
+    "href": "https://doi.org/10.1109/dcc55655.2023.00073",
+    "doi": "10.1109/dcc55655.2023.00073",
+    "pages": "331",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/dcc55655.2023.00073",
+      "https://doi.org/10.1109/dcc55655.2023.00073"
+    ],
+    "date": "2023-03",
+    "dateBasis": "conference",
+    "dateSource": "https://api.crossref.org/works/10.1109/dcc55655.2023.00073"
+  },
+  {
+    "id": "meng-2023-referencefreelosslesscompressionofnanoporesequ",
+    "title": "Reference-free lossless compression of nanopore sequencing reads using an approximate assembly approach",
+    "authors": [
+      "Qingxi Meng",
+      "Shubham Chandak",
+      "Yifan Zhu",
+      "Tsachy Weissman"
+    ],
+    "venue": "Scientific Reports",
+    "year": 2023,
+    "type": "journal",
+    "href": "https://doi.org/10.1038/s41598-023-29267-8",
+    "doi": "10.1038/s41598-023-29267-8",
+    "volume": "13",
+    "issue": "1",
+    "articleNumber": "2082",
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41598-023-29267-8",
+      "https://doi.org/10.1038/s41598-023-29267-8"
+    ],
+    "date": "2023-02-06",
+    "dateBasis": "journal",
+    "dateSource": "https://api.crossref.org/works/10.1038/s41598-023-29267-8"
+  },
+  {
+    "id": "tandon-2023-txt2vidultralowbitratecompressionoftalkinghead",
+    "title": "Txt2Vid: Ultra-Low Bitrate Compression of Talking-Head Videos via Text",
+    "authors": [
+      "Pulkit Tandon",
+      "Shubham Chandak",
+      "Pat Pataranutaporn",
+      "Yimeng Liu",
+      "Anesu M. Mapuranga",
+      "Pattie Maes",
+      "Tsachy Weissman",
+      "Misha Sra"
+    ],
+    "venue": "IEEE Journal on Selected Areas in Communications",
+    "year": 2023,
+    "type": "journal",
+    "href": "https://doi.org/10.1109/jsac.2022.3221953",
+    "doi": "10.1109/jsac.2022.3221953",
+    "volume": "41",
+    "issue": "1",
+    "pages": "107–118",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/jsac.2022.3221953",
+      "https://doi.org/10.1109/jsac.2022.3221953",
+      "https://arxiv.org/abs/2106.14014"
+    ],
+    "arxiv": "2106.14014",
+    "date": "2023-01",
+    "dateBasis": "journal",
+    "dateSource": "https://api.crossref.org/works/10.1109/jsac.2022.3221953"
+  },
+  {
+    "id": "pergament-2022-2212-10674",
+    "title": "PIM: Video Coding using Perceptual Importance Maps",
+    "authors": [
+      "Evgenya Pergament",
+      "Pulkit Tandon",
+      "Oren Rippel",
+      "Lubomir Bourdev",
+      "Alexander G. Anderson",
+      "Bruno Olshausen",
+      "Tsachy Weissman",
+      "Sachin Katti",
+      "Kedar Tatwawadi"
+    ],
+    "venue": "Preprint",
+    "year": 2022,
+    "type": "preprint",
+    "href": "https://arxiv.org/abs/2212.10674",
+    "arxiv": "2212.10674",
+    "sources": [
+      "https://arxiv.org/abs/2212.10674"
+    ],
+    "date": "2022-12-20",
+    "dateBasis": "preprint",
+    "dateSource": "https://arxiv.org/abs/2212.10674"
+  },
+  {
+    "id": "feder-2022-editorialmoderncompression",
+    "title": "Editorial Modern Compression",
+    "authors": [
+      "Meir Feder",
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE Journal on Selected Areas in Information Theory",
+    "year": 2022,
+    "type": "editorial",
+    "href": "https://doi.org/10.1109/jsait.2023.3278382",
+    "doi": "10.1109/jsait.2023.3278382",
+    "volume": "3",
+    "issue": "4",
+    "pages": "604",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/jsait.2023.3278382",
+      "https://doi.org/10.1109/jsait.2023.3278382"
+    ],
+    "date": "2022-12",
+    "dateBasis": "journal",
+    "dateSource": "https://api.crossref.org/works/10.1109/jsait.2023.3278382"
+  },
+  {
+    "id": "isik-2022-lossycompressionofnoisydataforprivateanddataef",
+    "title": "Lossy Compression of Noisy Data for Private and Data-Efficient Learning",
+    "authors": [
+      "Berivan Isik",
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE Journal on Selected Areas in Information Theory",
+    "year": 2022,
+    "type": "journal",
+    "href": "https://doi.org/10.1109/jsait.2023.3260720",
+    "doi": "10.1109/jsait.2023.3260720",
+    "volume": "3",
+    "issue": "4",
+    "pages": "815–823",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/jsait.2023.3260720",
+      "https://doi.org/10.1109/jsait.2023.3260720",
+      "https://arxiv.org/abs/2202.02892"
+    ],
+    "arxiv": "2202.02892",
+    "date": "2022-12",
+    "dateBasis": "journal",
+    "dateSource": "https://api.crossref.org/works/10.1109/jsait.2023.3260720"
+  },
+  {
+    "id": "zhang-2022-leveragingthehintsadaptivebiddinginrepeatedfir",
+    "title": "Leveraging the Hints: Adaptive Bidding in Repeated First-Price Auctions",
+    "authors": [
+      "Wei Zhang",
+      "Yanjun Han",
+      "Zhengyuan Zhou",
+      "Aaron Flores",
+      "Tsachy Weissman"
+    ],
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
+    "year": 2022,
+    "type": "conference",
+    "href": "https://doi.org/10.52202/068431-1550",
+    "doi": "10.52202/068431-1550",
+    "volume": "35",
+    "pages": "21329–21341",
+    "sources": [
+      "https://api.crossref.org/works/10.52202/068431-1550",
+      "https://doi.org/10.52202/068431-1550",
+      "https://arxiv.org/abs/2211.06358"
+    ],
+    "arxiv": "2211.06358",
+    "date": "2022-11-28",
+    "dateBasis": "conference",
+    "dateSource": "https://neurips.cc/Conferences/2022"
+  },
+  {
+    "id": "lee-2022-thehumanpangenomessequenceconservationrevealsa",
+    "title": "The Human Pangenome’s sequence conservation reveals a landscape of polymorphic structural variations",
+    "authors": [
+      "HoJoon Lee",
+      "Stephanie U. Greer",
+      "Dmitri S. Pavlichin",
+      "Christopher R. Hughes",
+      "Bo Zhou",
+      "Tsachy Weissman",
+      "Human Pangenome Reference Consortium",
+      "Hanlee P. Ji"
+    ],
+    "venue": "bioRxiv",
+    "year": 2022,
+    "type": "preprint",
+    "href": "https://doi.org/10.1101/2022.10.06.511239",
+    "doi": "10.1101/2022.10.06.511239",
+    "corporateAuthors": [
+      "Human Pangenome Reference Consortium"
+    ],
+    "sources": [
+      "https://api.crossref.org/works/10.1101/2022.10.06.511239",
+      "https://doi.org/10.1101/2022.10.06.511239"
+    ],
+    "date": "2022-10-07",
+    "dateBasis": "preprint",
+    "dateSource": "https://api.crossref.org/works/10.1101/2022.10.06.511239"
+  },
+  {
+    "id": "pergament-2022-aninteractiveannotationtoolforperceptualvideoc",
+    "title": "An Interactive Annotation Tool for Perceptual Video Compression",
+    "authors": [
+      "Evgenya Pergament",
+      "Pulkit Tandon",
+      "Kedar Tatwawadi",
+      "Oren Rippel",
+      "Lubomir Bourdev",
+      "Bruno Olshausen",
+      "Tsachy Weissman",
+      "Sachin Katti",
+      "Alexander G. Anderson"
+    ],
+    "venue": "14th International Conference on Quality of Multimedia Experience (QoMEX)",
+    "year": 2022,
+    "type": "conference",
+    "href": "https://doi.org/10.1109/qomex55416.2022.9900911",
+    "doi": "10.1109/qomex55416.2022.9900911",
+    "pages": "1–6",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/qomex55416.2022.9900911",
+      "https://doi.org/10.1109/qomex55416.2022.9900911",
+      "https://arxiv.org/abs/2205.03969"
+    ],
+    "arxiv": "2205.03969",
+    "date": "2022-09-05",
+    "dateBasis": "conference",
+    "dateSource": "https://api.crossref.org/works/10.1109/qomex55416.2022.9900911"
+  },
+  {
+    "id": "isik-2022-learningunderstorageandprivacyconstraints",
+    "title": "Learning under Storage and Privacy Constraints",
+    "authors": [
+      "Berivan Isik",
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE International Symposium on Information Theory (ISIT)",
+    "year": 2022,
+    "type": "conference",
+    "href": "https://doi.org/10.1109/isit50566.2022.9834601",
+    "doi": "10.1109/isit50566.2022.9834601",
+    "pages": "1844–1849",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/isit50566.2022.9834601",
+      "https://doi.org/10.1109/isit50566.2022.9834601"
+    ],
+    "date": "2022-06-26",
+    "dateBasis": "conference",
+    "dateSource": "https://api.crossref.org/works/10.1109/isit50566.2022.9834601"
+  },
+  {
+    "id": "danry-2022-aigeneratedcharactersputtingdeepfakestogooduse",
+    "title": "AI-Generated Characters: Putting Deepfakes to Good Use",
+    "authors": [
+      "Valdemar Danry",
+      "Joanne Leong",
+      "Pat Pataranutaporn",
+      "Pulkit Tandon",
+      "Yimeng Liu",
+      "Roy Shilkrot",
+      "Parinya Punpongsanon",
+      "Tsachy Weissman",
+      "Pattie Maes",
+      "Misha Sra"
+    ],
+    "venue": "CHI Conference on Human Factors in Computing Systems Extended Abstracts",
+    "year": 2022,
+    "type": "conference",
+    "href": "https://doi.org/10.1145/3491101.3503736",
+    "doi": "10.1145/3491101.3503736",
+    "pages": "1–5",
+    "sources": [
+      "https://api.crossref.org/works/10.1145/3491101.3503736",
+      "https://doi.org/10.1145/3491101.3503736"
+    ],
+    "articleNumber": "119",
+    "date": "2022-04-27",
+    "dateBasis": "conference",
+    "dateSource": "https://api.crossref.org/works/10.1145/3491101.3503736"
+  },
+  {
+    "id": "pavlichin-2022-kmerkeysawebresourceforsearchingindexedgenomea",
+    "title": "KmerKeys: a web resource for searching indexed genome assemblies and variants",
+    "authors": [
+      "Dmitri S. Pavlichin",
+      "HoJoon Lee",
+      "Stephanie U. Greer",
+      "Susan M. Grimes",
+      "Tsachy Weissman",
+      "Hanlee P. Ji"
+    ],
+    "venue": "Nucleic Acids Research",
+    "year": 2022,
+    "type": "journal",
+    "href": "https://doi.org/10.1093/nar/gkac266",
+    "doi": "10.1093/nar/gkac266",
+    "volume": "50",
+    "issue": "W1",
+    "pages": "W448–W453",
+    "sources": [
+      "https://api.crossref.org/works/10.1093/nar/gkac266",
+      "https://doi.org/10.1093/nar/gkac266"
+    ],
+    "date": "2022-04-26",
+    "dateBasis": "journal",
+    "dateSource": "https://api.crossref.org/works/10.1093/nar/gkac266"
+  },
+  {
+    "id": "isik-2022-model-pruning",
+    "title": "An Information-Theoretic Justification for Model Pruning",
+    "authors": [
+      "Berivan Isik",
+      "Tsachy Weissman",
+      "Albert No"
+    ],
+    "venue": "Proceedings of the 25th International Conference on Artificial Intelligence and Statistics (AISTATS)",
+    "series": "Proceedings of Machine Learning Research",
+    "volume": "151",
+    "pages": "3821–3846",
+    "year": 2022,
+    "type": "conference",
+    "href": "https://proceedings.mlr.press/v151/isik22a.html",
+    "arxiv": "2102.08329",
+    "sources": [
+      "https://proceedings.mlr.press/v151/isik22a.html",
+      "https://arxiv.org/abs/2102.08329"
+    ],
+    "date": "2022-03-28",
+    "dateBasis": "conference",
+    "dateSource": "https://proceedings.mlr.press/v151/isik22a.html"
+  },
+  {
+    "id": "zhang-2022-classificationandclusteringofrnacrosslinkligat",
+    "title": "Classification and clustering of RNA crosslink-ligation data reveal complex structures and homodimers",
+    "authors": [
+      "Minjie Zhang",
+      "Irena T. Hwang",
+      "Kongpan Li",
+      "Jianhui Bai",
+      "Jian-Fu Chen",
+      "Tsachy Weissman",
+      "James Y. Zou",
+      "Zhipeng Lu"
+    ],
+    "venue": "Genome Research",
+    "year": 2022,
+    "type": "journal",
+    "href": "https://doi.org/10.1101/gr.275979.121",
+    "doi": "10.1101/gr.275979.121",
+    "volume": "32",
+    "issue": "5",
+    "pages": "968–985",
+    "sources": [
+      "https://api.crossref.org/works/10.1101/gr.275979.121",
+      "https://doi.org/10.1101/gr.275979.121"
+    ],
+    "date": "2022-03-24",
+    "dateBasis": "journal",
+    "dateSource": "https://api.crossref.org/works/10.1101/gr.275979.121"
+  },
+  {
+    "id": "han-2021-geometriclowerboundsfordistributedparameterest",
+    "title": "Geometric Lower Bounds for Distributed Parameter Estimation Under Communication Constraints",
+    "authors": [
+      "Yanjun Han",
+      "Ayfer Özgür",
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE Transactions on Information Theory",
+    "year": 2021,
+    "type": "journal",
+    "href": "https://doi.org/10.1109/tit.2021.3108952",
+    "doi": "10.1109/tit.2021.3108952",
+    "volume": "67",
+    "issue": "12",
+    "pages": "8248–8263",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/tit.2021.3108952",
+      "https://doi.org/10.1109/tit.2021.3108952"
+    ],
+    "date": "2021-12",
+    "dateBasis": "journal",
+    "dateSource": "https://api.crossref.org/works/10.1109/tit.2021.3108952"
+  },
+  {
+    "id": "han-2021-common-randomness-journal",
+    "title": "Optimal Communication Rates and Combinatorial Properties for Common Randomness Generation",
+    "authors": [
+      "Yanjun Han",
+      "Kedar Tatwawadi",
+      "Gowtham R. Kurri",
+      "Zhengqing Zhou",
+      "Vinod M. Prabhakaran",
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE Transactions on Information Theory",
+    "year": 2021,
+    "type": "journal",
+    "href": "https://doi.org/10.1109/tit.2021.3119976",
+    "doi": "10.1109/tit.2021.3119976",
+    "volume": "67",
+    "issue": "12",
+    "pages": "7723–7739",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/tit.2021.3119976",
+      "https://doi.org/10.1109/tit.2021.3119976"
+    ],
+    "date": "2021-12",
+    "dateBasis": "journal",
+    "dateSource": "https://api.crossref.org/works/10.1109/tit.2021.3119976"
+  },
+  {
+    "id": "zhang-2021-meowaspaceefficientnonparametricbidshadingalgo",
+    "title": "MEOW: A Space-Efficient Nonparametric Bid Shading Algorithm",
+    "authors": [
+      "Wei Zhang",
+      "Brendan Kitts",
+      "Yanjun Han",
+      "Zhengyuan Zhou",
+      "Tingyu Mao",
+      "Hao He",
+      "Shengjun Pan",
+      "Aaron Flores",
+      "San Gultekin",
+      "Tsachy Weissman"
+    ],
+    "venue": "Proceedings of the 27th ACM SIGKDD Conference on Knowledge Discovery & Data Mining",
+    "year": 2021,
+    "type": "conference",
+    "href": "https://doi.org/10.1145/3447548.3467113",
+    "doi": "10.1145/3447548.3467113",
+    "pages": "3928–3936",
+    "sources": [
+      "https://api.crossref.org/works/10.1145/3447548.3467113",
+      "https://doi.org/10.1145/3447548.3467113"
+    ],
+    "date": "2021-08-14",
+    "dateBasis": "conference",
+    "dateSource": "https://api.crossref.org/works/10.1145/3447548.3467113"
+  },
+  {
+    "id": "han-2021-common-randomness-isit",
+    "title": "Optimal Communication Rates and Combinatorial Properties for Common Randomness Generation",
+    "authors": [
+      "Yanjun Han",
+      "Kedar Tatwawadi",
+      "Gowtham R. Kurri",
+      "Zhengqing Zhou",
+      "Vinod M. Prabhakaran",
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE International Symposium on Information Theory (ISIT)",
+    "year": 2021,
+    "type": "conference",
+    "href": "https://doi.org/10.1109/isit45174.2021.9518090",
+    "doi": "10.1109/isit45174.2021.9518090",
+    "pages": "1931–1936",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/isit45174.2021.9518090",
+      "https://doi.org/10.1109/isit45174.2021.9518090"
+    ],
+    "date": "2021-07-12",
+    "dateBasis": "conference",
+    "dateSource": "https://api.crossref.org/works/10.1109/isit45174.2021.9518090"
+  },
+  {
+    "id": "prabhakar-2021-reducinglatencyandbandwidthforvideostreamingus",
+    "title": "Reducing latency and bandwidth for video streaming using keypoint extraction and digital puppetry",
+    "authors": [
+      "Roshan Prabhakar",
+      "Shubham Chandak",
+      "Carina Chiu",
+      "Renee Liang",
+      "Huong Nguyen",
+      "Kedar Tatwawadi",
+      "Tsachy Weissman"
+    ],
+    "venue": "Data Compression Conference (DCC)",
+    "year": 2021,
+    "type": "conference",
+    "href": "https://doi.org/10.1109/dcc50243.2021.00057",
+    "doi": "10.1109/dcc50243.2021.00057",
+    "pages": "360",
+    "sources": [
+      "https://api.crossref.org/works/10.1109/dcc50243.2021.00057",
+      "https://doi.org/10.1109/dcc50243.2021.00057"
+    ],
+    "date": "2021-03",
+    "dateBasis": "conference",
+    "dateSource": "https://api.crossref.org/works/10.1109/dcc50243.2021.00057"
+  }
+]

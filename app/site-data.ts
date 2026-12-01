@@ -1,3 +1,5 @@
+import { formatAuthors, publicationCatalog, type PublicationRecord } from "./publications/publication-data";
+
 export type ResearchArea = {
   slug: string;
   number: string;
@@ -9,17 +11,10 @@ export type ResearchArea = {
   selectedTitles: string[];
 };
 
-export type Publication = {
-  title: string;
+export type Publication = Omit<PublicationRecord, "authors"> & {
   authors: string;
-  venue: string;
-  year: number;
-  topic: "Theory" | "Learning" | "Systems" | "Science";
-  href: string;
+  topic?: "Theory" | "Learning" | "Systems" | "Science";
   kind?: "blog";
-  bib?: string;
-  code?: string;
-  note?: string;
 };
 
 export type Person = {
@@ -98,195 +93,12 @@ export const researchAreas: ResearchArea[] = [
   },
 ];
 
-export const publications: Publication[] = [
-  {
-    title:
-      "A Bit, Too Many Proofs? Our Journey Through the Courtade–Kumar Conjecture",
-    authors: "Matthew Ho, Abhiram Gorle, and Tsachy Weissman",
-    venue: "Research blog",
-    year: 2026,
-    topic: "Theory",
-    href: "/ck/",
-    kind: "blog",
-    note: "Open Problems in Information Theory",
-  },
-  {
-    title:
-      "Information, Estimation, and Prediction for Discrete Memoryless Channels via Poissonization",
-    authors: "Abhiram Gorle and Tsachy Weissman",
-    venue: "arXiv:2610.27737",
-    year: 2026,
-    topic: "Theory",
-    href: "https://arxiv.org/abs/2610.27737",
-    note: "Information–estimation relations",
-  },
-  {
-    title: "A Poisson Transition and Bias Law for KSG Mutual-Information Estimation",
-    authors: "Abhiram Gorle and Tsachy Weissman",
-    venue: "Preprint · October 2026",
-    year: 2026,
-    topic: "Theory",
-    href: "/papers/gorle-weissman-ksg-poisson-transition-2026.pdf",
-    bib: "/papers/gorle-weissman-ksg-poisson-transition-2026.bib",
-    note: "Mutual-information estimation",
-  },
-  {
-    title: "A Framework for Compressive On-Chip Action Potential Recording",
-    authors:
-      "Pumiao Yan, Dante G. Muratore, E. J. Chichilnisky, Boris Murmann, and Tsachy Weissman",
-    venue: "IEEE Transactions on Biomedical Engineering 73(5)",
-    year: 2026,
-    topic: "Science",
-    href: "https://doi.org/10.1109/TBME.2025.3615514",
-    note: "Neural recording",
-  },
-  {
-    title: "Universal Discrete Filtering With Lookahead or Delay",
-    authors: "Pumiao Yan, Jiwon Jeong, Naomi Sagan, and Tsachy Weissman",
-    venue: "IEEE Transactions on Information Theory 72(1)",
-    year: 2026,
-    topic: "Theory",
-    href: "https://arxiv.org/abs/2501.10609",
-    note: "Universal filtering",
-  },
-  {
-    title: "The LZ78 Source",
-    authors: "Naomi Sagan, Amir Dembo, Matthew Ho, and Tsachy Weissman",
-    venue: "IEEE Transactions on Information Theory",
-    year: 2026,
-    topic: "Theory",
-    href: "https://arxiv.org/abs/2503.10574",
-    note: "Compression theory",
-  },
-  {
-    title:
-      "GaussianVision: Vision-Language Alignment from Compressed Image Representations using 2D Gaussian Splatting",
-    authors: "Yasmine Omri, Connor Ding, Tsachy Weissman, and Thierry Tambe",
-    venue: "CVPR · Highlight",
-    year: 2026,
-    topic: "Learning",
-    href: "https://openaccess.thecvf.com/content/CVPR2026/html/Omri_GaussianVision_Vision-Language_Alignment_from_Compressed_Image_Representations_using_2D_Gaussian_CVPR_2026_paper.html",
-    note: "Vision + compression",
-  },
-  {
-    title: "An Information-Theoretic Perspective on LLM Tokenizers",
-    authors:
-      "Mete Erdogan, Abhiram Rao Gorle, Shubham Chandak, Mert Pilanci, and Tsachy Weissman",
-    venue: "arXiv:2601.09039",
-    year: 2026,
-    topic: "Learning",
-    href: "https://arxiv.org/abs/2601.09039",
-    note: "Language models",
-  },
-  {
-    title: "Information-computation trade-offs in non-linear transforms",
-    authors:
-      "Connor Ding, Abhiram Rao Gorle, Jiwon Jeong, Naomi Sagan, and Tsachy Weissman",
-    venue: "Philosophical Transactions of the Royal Society A 384(2315), 20240509",
-    year: 2026,
-    topic: "Systems",
-    href: "https://doi.org/10.1098/rsta.2024.0509",
-    note: "Representation efficiency",
-  },
-  {
-    title: "ItDPDM: Information-Theoretic Discrete Poisson Diffusion Model",
-    authors:
-      "Sagnik Bhattacharya, Abhiram Gorle, Ahsan Bilal, Connor Ding, Amit Kumar Singh Yadav, and Tsachy Weissman",
-    venue: "NeurIPS",
-    year: 2025,
-    topic: "Learning",
-    href: "https://arxiv.org/abs/2505.05082",
-    note: "Discrete generation",
-  },
-  {
-    title: "Win Fast or Lose Slow: Balancing Speed and Accuracy in Latency-Sensitive Decisions of LLMs",
-    authors:
-      "Hao Kang, Qingru Zhang, Han Cai, Weiyuan Xu, Tushar Krishna, Yilun Du, and Tsachy Weissman",
-    venue: "arXiv:2505.19481",
-    year: 2025,
-    topic: "Systems",
-    href: "https://arxiv.org/abs/2505.19481",
-    code: "https://github.com/haokang-timmy/Win-Fast-or-Lose-Slow",
-    note: "Latency-aware AI",
-  },
-  {
-    title: "LZMidi: Compression-Based Symbolic Music Generation",
-    authors:
-      "Connor Ding, Abhiram Gorle, Sagnik Bhattacharya, Divija Hasteer, Naomi Sagan, and Tsachy Weissman",
-    venue: "IEEE International Symposium on Information Theory (ISIT)",
-    year: 2025,
-    topic: "Learning",
-    href: "https://doi.org/10.1109/ISIT63088.2025.11195229",
-    note: "Universal generation",
-  },
-  {
-    title: "Genomic Data Classification via Universal Compression",
-    authors:
-      "Yasmine Omri, Naomi Sagan, Eugene Min, Heewoong Choi, Taesup Moon, and Tsachy Weissman",
-    venue: "ISMB/ECCB",
-    year: 2025,
-    topic: "Science",
-    href: "https://doi.org/10.21203/rs.3.rs-6363017/v2",
-    note: "Genomics",
-  },
-  {
-    title: "A Family of LZ78-based Universal Sequential Probability Assignments",
-    authors: "Naomi Sagan and Tsachy Weissman",
-    venue: "IEEE Transactions on Information Theory 72(4)",
-    year: 2026,
-    topic: "Theory",
-    href: "https://arxiv.org/abs/2410.06589",
-    note: "Universal probability",
-  },
-  {
-    title: "Mutual Information Upper Bounds for Uniform Inputs Through the Deletion Channel",
-    authors: "Federico Pernice, Berivan Isik, and Tsachy Weissman",
-    venue: "IEEE Transactions on Information Theory 70(7)",
-    year: 2024,
-    topic: "Theory",
-    href: "https://doi.org/10.1109/TIT.2024.3389925",
-    note: "Channel theory",
-  },
-  // Selected earlier work; the archive is intentionally not an exhaustive bibliography.
-  {
-    title: "Exact Optimality of Communication-Privacy-Utility Tradeoffs in Distributed Mean Estimation",
-    authors: "Berivan Isik, Wei-Ning Chen, Ayfer Özgür, Tsachy Weissman, and Albert No",
-    venue: "NeurIPS",
-    year: 2023,
-    topic: "Theory",
-    href: "https://papers.nips.cc/paper/2023/hash/76bea0a1cf7bf9b78f842009f6de15a1-Abstract-Conference.html",
-    note: "Distributed estimation",
-  },
-  {
-    title: "Sparse Random Networks for Communication-Efficient Federated Learning",
-    authors: "Berivan Isik, Francesco Pase, Deniz Gündüz, Tsachy Weissman, and Michele Zorzi",
-    venue: "ICLR",
-    year: 2023,
-    topic: "Learning",
-    href: "https://openreview.net/forum?id=k1FHgri5y3-",
-    note: "Federated learning",
-  },
-  {
-    title: "An Information-Theoretic Justification for Model Pruning",
-    authors: "Berivan Isik, Tsachy Weissman, and Albert No",
-    venue: "AISTATS · Proceedings of Machine Learning Research 151, 3821–3846",
-    year: 2022,
-    topic: "Learning",
-    href: "https://proceedings.mlr.press/v151/isik22a.html",
-    note: "Model compression",
-  },
-  {
-    title: "Leveraging the Hints: Adaptive Bidding in Repeated First-Price Auctions",
-    authors: "Wei Zhang, Yanjun Han, Zhengyuan Zhou, Aaron Flores, and Tsachy Weissman",
-    venue: "NeurIPS",
-    year: 2022,
-    topic: "Theory",
-    href: "https://proceedings.neurips.cc/paper_files/paper/2022/hash/86419aba4e5eafd2b1009a2e3c540bb0-Abstract-Conference.html",
-    note: "Sequential decisions",
-  },
-];
-
-publications.sort((a, b) => b.year - a.year);
+// Reuse the canonical bibliography instead of maintaining a second citation list.
+export const publications: Publication[] = publicationCatalog.map((paper) => ({
+  ...paper,
+  authors: formatAuthors(paper),
+  ...(paper.type === "blog" ? { kind: "blog" as const } : {}),
+}));
 
 const scholarSearch = (name: string) =>
   `https://scholar.google.com/scholar?q=${encodeURIComponent(`author:"${name}"`)}`;

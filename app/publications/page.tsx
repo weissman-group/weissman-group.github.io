@@ -1,11 +1,12 @@
 import { pageMetadata } from "../page-metadata";
 import { PageHeader } from "../site-components";
-import { publications } from "../site-data";
+import { publicationCatalog } from "./publication-data";
 import { PublicationArchive } from "./publication-archive";
+import "./publications.css";
 
 export const metadata = pageMetadata(
   "Publications",
-  "Selected recent publications from the Weissman Research Group in information theory, learning, systems, and scientific applications.",
+  "Publications from the Weissman Research Group, 2021 onward, with full author lists, venues, years, and paper links.",
   "/publications/",
 );
 
@@ -13,25 +14,17 @@ export const dynamic = "force-static";
 
 export default function PublicationsPage() {
   return (
-    <main id="main-content">
-      <PageHeader
-        compact
-        title="Publications"
-        description="Selected work from 2022 onward. Search by title, author, venue, year, or research area."
-      />
-
-      <div className="content-section">
-        <PublicationArchive publications={publications} />
-        <div className="theorem-box">
-          <span className="theorem-label">Complete record.</span>
-          <p>
-            For the full bibliography and citation history, visit Professor
-            Weissman’s{" "}
-            <a href="https://scholar.google.com/citations?user=nTiSnwUAAAAJ&hl=en">
-              Google Scholar profile
-            </a>{" "}
-            or <a href="https://dblp.org/pid/34/2720.html">DBLP</a>.
+    <main id="main-content" className="publications-page">
+      <PageHeader compact title="Publications"
+        description="2021 onward. Full citations, newest first within each year." />
+      <div className="content-section bibliography">
+        <PublicationArchive publications={publicationCatalog} />
+        <div className="bibliography-footer">
+          <p>Earlier publications:{" "}
+            <a href="https://scholar.google.com/citations?user=nTiSnwUAAAAJ&hl=en">Google Scholar</a>
+            {" · "}<a href="https://dblp.org/pid/34/2720.html">DBLP</a>.
           </p>
+          <p>Last updated <time dateTime="2026-12-01">December 1, 2026</time>.</p>
         </div>
       </div>
     </main>
