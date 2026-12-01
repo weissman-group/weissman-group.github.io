@@ -31,13 +31,13 @@ export const metadata: Metadata = {
     siteName: "Weissman Research Group",
     title: "Weissman Research Group · Stanford University",
     description:
-      "Information theory and algorithms for storing sequences, predicting observations, and approaching fundamental limits.",
+      "The science of information—from first principles to useful systems.",
     images: [
       {
         url: "/og.png",
         width: 1733,
         height: 907,
-        alt: "Weissman Research Group — Information, Intelligence & Inference.",
+        alt: "Weissman Research Group — The science of information.",
       },
     ],
   },
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Weissman Research Group · Stanford University",
     description:
-      "Information theory and algorithms for storing sequences, predicting observations, and approaching fundamental limits.",
+      "The science of information—from first principles to useful systems.",
     images: ["/og.png"],
   },
 };

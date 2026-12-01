@@ -7,8 +7,9 @@ const navigation = [
   { label: "Research", href: "/research/" },
   { label: "People", href: "/people/" },
   { label: "Publications", href: "/publications/" },
+  { label: "News", href: "/news/" },
   { label: "Outreach", href: "/outreach/" },
-  { label: "News & press", href: "/news/" },
+  { label: "Media & press", href: "/media/" },
 ];
 
 const moreNavigation = [

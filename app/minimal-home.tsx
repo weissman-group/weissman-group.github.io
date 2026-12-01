@@ -1,74 +1,115 @@
 import { I3Mark } from "./i3-mark";
 
-const selectedWork = [
+const primaryDestinations = [
   {
-    title: "Compressing 195 GB of DNA sequencing data to under 7 GB",
-    finding: "On a human whole-genome dataset, SPRING achieved that reduction with lossless compression of the sequencing data.",
-    authors: "Shubham Chandak et al.",
-    venue: "Bioinformatics",
-    year: 2019,
-    href: "https://pubmed.ncbi.nlm.nih.gov/30535063/",
+    title: "Research",
+    href: "/research/",
+    icon: "research",
   },
   {
-    title: "Connecting information, estimation, and prediction",
-    finding: "For a fixed discrete channel, the rate at which information grows with the expected number of observations equals the optimal relative-entropy prediction loss.",
-    authors: "Abhiram Gorle and Tsachy Weissman",
-    venue: "Preprint",
-    year: 2026,
-    href: "https://arxiv.org/abs/2610.27737",
+    title: "People",
+    href: "/people/",
+    icon: "people",
   },
   {
-    title: "Generating symbolic music with universal compression",
-    finding: "LZMidi uses an LZ78-based probability model to generate symbolic music on standard CPUs with low training and sampling costs.",
-    authors: "Connor Ding et al.",
-    venue: "ISIT",
-    year: 2025,
-    href: "https://doi.org/10.1109/ISIT63088.2025.11195229",
+    title: "Publications",
+    href: "/publications/",
+    icon: "publications",
   },
   {
-    title: "A Bit, Too Many Proofs?",
-    finding: "An account of our AI-assisted work on the Courtade–Kumar conjecture, with a visual guide to the proof and its dependencies.",
-    authors: "Matthew Ho, Abhiram Gorle, and Tsachy Weissman",
-    venue: "Research blog",
-    year: 2026,
-    href: "/ck/",
+    title: "News",
+    href: "/news/",
+    icon: "news",
   },
-];
+] as const;
+
+function DestinationIcon({
+  kind,
+}: {
+  kind: (typeof primaryDestinations)[number]["icon"];
+}) {
+  return (
+    <svg
+      aria-hidden="true"
+      className="i3-destination-icon"
+      fill="none"
+      viewBox="0 0 32 32"
+    >
+      {kind === "research" ? (
+        <>
+          <circle cx="11" cy="11" r="5.5" />
+          <path d="m15 15 5 5M18.5 24.5h7M22 21v7" />
+        </>
+      ) : null}
+      {kind === "people" ? (
+        <>
+          <circle cx="12" cy="10" r="4" />
+          <circle cx="22" cy="12" r="3" />
+          <path d="M4.5 26c.7-5 3.2-7.5 7.5-7.5s6.8 2.5 7.5 7.5M18 19.5c4.9-.8 7.9 1.3 8.7 6.5" />
+        </>
+      ) : null}
+      {kind === "publications" ? (
+        <>
+          <path d="M7 4.5h13l5 5V27.5H7z" />
+          <path d="M20 4.5v5h5M11 15h10M11 19h10M11 23h6" />
+        </>
+      ) : null}
+      {kind === "news" ? (
+        <>
+          <path d="M5 8.5h22v17H5zM9 13h7v6H9zM19 13h4M19 17h4M9 22h14" />
+          <path d="M8 5h16" />
+        </>
+      ) : null}
+    </svg>
+  );
+}
 
 export default function MinimalHome() {
   return (
-    <main id="main-content" className="group-home">
-      <section className="group-home-hero" aria-labelledby="home-title">
-        <div className="home-copy">
-          <h1 id="home-title" className="group-home-title">
-            <span>Information,</span>
-            <span>Intelligence</span>
-            <span>&amp; Inference</span>
-          </h1>
-          <p className="group-home-intro">
-            How many bits do we need to store a sequence exactly? What if we only
-            want to predict what comes next? We use information theory to study
-            what each task requires and design algorithms that approach those limits.
-          </p>
+    <main id="main-content" className="i3-home">
+      <section className="i3-hero" aria-labelledby="i3-title">
+        <div className="i3-hero-copy">
+          <div className="i3-heading-lockup">
+            <h1 id="i3-title">
+              <span>Information,</span>
+              <span>Intelligence</span>
+              <span>&amp; Inference</span>
+            </h1>
+          </div>
         </div>
-        <div className="home-diagram">
+
+        <div className="i3-hero-mark">
           <I3Mark />
         </div>
-      </section>
 
-      <section className="home-work" aria-labelledby="selected-work-title">
-        <h2 id="selected-work-title">Selected work</h2>
-        {selectedWork.map((work) => (
-          <article className="home-work-item" key={work.href}>
-            <h3><a href={work.href}>{work.title}</a></h3>
-            <p className="home-work-finding">{work.finding}</p>
-            <p className="home-work-meta">
-              {work.authors} <span aria-hidden="true">·</span>{" "}
-              <cite>{work.venue}</cite> <span aria-hidden="true">·</span>{" "}
-              <time dateTime={String(work.year)}>{work.year}</time>
-            </p>
-          </article>
-        ))}
+        <div className="i3-hero-details">
+          <p className="i3-thesis">
+            The science of information: from first principles to useful systems.
+          </p>
+          <p className="i3-description">
+            We study how information is represented, learned, compressed, and
+            recovered, and how those principles can make intelligent and
+            scientific systems more capable.
+          </p>
+          <div className="i3-actions">
+            <a className="i3-primary-action" href="/research/">
+              Explore our research <span aria-hidden="true">→</span>
+            </a>
+            <a className="i3-secondary-action" href="/people/">
+              Meet the group
+            </a>
+          </div>
+        </div>
+
+        <nav className="i3-destinations" aria-label="Explore the group">
+          {primaryDestinations.map((destination) => (
+            <a href={destination.href} key={destination.href}>
+              <DestinationIcon kind={destination.icon} />
+              <strong>{destination.title}</strong>
+              <span className="i3-destination-arrow" aria-hidden="true">↗</span>
+            </a>
+          ))}
+        </nav>
       </section>
     </main>
   );
