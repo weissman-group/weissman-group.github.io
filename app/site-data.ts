@@ -16,6 +16,7 @@ export type Publication = {
   year: number;
   topic: "Theory" | "Learning" | "Systems" | "Science";
   href: string;
+  kind?: "blog";
   bib?: string;
   code?: string;
   note?: string;
@@ -62,8 +63,8 @@ export const researchAreas: ResearchArea[] = [
     topics: ["rate–distortion", "efficient AI", "latency"],
     selectedTitles: [
       "Information-computation trade-offs in non-linear transforms",
-      "Win Fast or Lose Slow",
-      "GaussianVision",
+      "Win Fast or Lose Slow: Balancing Speed and Accuracy in Latency-Sensitive Decisions of LLMs",
+      "GaussianVision: Vision-Language Alignment from Compressed Image Representations using 2D Gaussian Splatting",
     ],
   },
   {
@@ -78,7 +79,7 @@ export const researchAreas: ResearchArea[] = [
     selectedTitles: [
       "ItDPDM: Information-Theoretic Discrete Poisson Diffusion Model",
       "LZMidi: Compression-Based Symbolic Music Generation",
-      "GaussianVision",
+      "GaussianVision: Vision-Language Alignment from Compressed Image Representations using 2D Gaussian Splatting",
     ],
   },
   {
@@ -106,6 +107,7 @@ export const publications: Publication[] = [
     year: 2026,
     topic: "Theory",
     href: "/ck/",
+    kind: "blog",
     note: "Open Problems in Information Theory",
   },
   {
@@ -180,10 +182,10 @@ export const publications: Publication[] = [
     title: "Information-computation trade-offs in non-linear transforms",
     authors:
       "Connor Ding, Abhiram Rao Gorle, Jiwon Jeong, Naomi Sagan, and Tsachy Weissman",
-    venue: "arXiv:2506.15948",
-    year: 2025,
+    venue: "Philosophical Transactions of the Royal Society A 384(2315), 20240509",
+    year: 2026,
     topic: "Systems",
-    href: "https://arxiv.org/abs/2506.15948",
+    href: "https://doi.org/10.1098/rsta.2024.0509",
     note: "Representation efficiency",
   },
   {
@@ -211,10 +213,10 @@ export const publications: Publication[] = [
     title: "LZMidi: Compression-Based Symbolic Music Generation",
     authors:
       "Connor Ding, Abhiram Gorle, Sagnik Bhattacharya, Divija Hasteer, Naomi Sagan, and Tsachy Weissman",
-    venue: "arXiv:2503.17654",
+    venue: "IEEE International Symposium on Information Theory (ISIT)",
     year: 2025,
     topic: "Learning",
-    href: "https://arxiv.org/abs/2503.17654",
+    href: "https://doi.org/10.1109/ISIT63088.2025.11195229",
     note: "Universal generation",
   },
   {
@@ -245,6 +247,43 @@ export const publications: Publication[] = [
     href: "https://doi.org/10.1109/TIT.2024.3389925",
     note: "Channel theory",
   },
+  // Selected earlier work; the archive is intentionally not an exhaustive bibliography.
+  {
+    title: "Exact Optimality of Communication-Privacy-Utility Tradeoffs in Distributed Mean Estimation",
+    authors: "Berivan Isik, Wei-Ning Chen, Ayfer Özgür, Tsachy Weissman, and Albert No",
+    venue: "NeurIPS",
+    year: 2023,
+    topic: "Theory",
+    href: "https://papers.nips.cc/paper/2023/hash/76bea0a1cf7bf9b78f842009f6de15a1-Abstract-Conference.html",
+    note: "Distributed estimation",
+  },
+  {
+    title: "Sparse Random Networks for Communication-Efficient Federated Learning",
+    authors: "Berivan Isik, Francesco Pase, Deniz Gündüz, Tsachy Weissman, and Michele Zorzi",
+    venue: "ICLR",
+    year: 2023,
+    topic: "Learning",
+    href: "https://openreview.net/forum?id=k1FHgri5y3-",
+    note: "Federated learning",
+  },
+  {
+    title: "An Information-Theoretic Justification for Model Pruning",
+    authors: "Berivan Isik, Tsachy Weissman, and Albert No",
+    venue: "AISTATS · Proceedings of Machine Learning Research 151, 3821–3846",
+    year: 2022,
+    topic: "Learning",
+    href: "https://proceedings.mlr.press/v151/isik22a.html",
+    note: "Model compression",
+  },
+  {
+    title: "Leveraging the Hints: Adaptive Bidding in Repeated First-Price Auctions",
+    authors: "Wei Zhang, Yanjun Han, Zhengyuan Zhou, Aaron Flores, and Tsachy Weissman",
+    venue: "NeurIPS",
+    year: 2022,
+    topic: "Theory",
+    href: "https://proceedings.neurips.cc/paper_files/paper/2022/hash/86419aba4e5eafd2b1009a2e3c540bb0-Abstract-Conference.html",
+    note: "Sequential decisions",
+  },
 ];
 
 publications.sort((a, b) => b.year - a.year);
@@ -252,53 +291,54 @@ publications.sort((a, b) => b.year - a.year);
 const scholarSearch = (name: string) =>
   `https://scholar.google.com/scholar?q=${encodeURIComponent(`author:"${name}"`)}`;
 
+// Fill in the blank student `detail` fields when approved research summaries arrive.
 export const people = {
   phd: [
     {
       name: "Aayush Rajesh",
-      detail: "Research summary forthcoming.",
+      detail: "",
       href: "https://aayush2003.github.io/",
-      scholar: scholarSearch("Aayush Rajesh"),
+      scholar: "https://scholar.google.com/citations?user=jpcTTOYAAAAJ&hl=en",
       image: "/people/aayush-rajesh.jpg",
     },
     {
       name: "Abhiram Gorle",
-      detail: "Research summary forthcoming.",
+      detail: "",
       href: "https://abhiram3001.github.io/",
       scholar: scholarSearch("Abhiram Rao Gorle"),
       image: "/people/abhiram-gorle.png",
     },
     {
       name: "Connor Ding",
-      detail: "Research summary forthcoming.",
+      detail: "",
       href: "https://www.czsding.com/",
-      scholar: scholarSearch("Connor Ding"),
+      scholar: "https://scholar.google.com/citations?user=CYUwVC8AAAAJ&hl=en",
       image: "/people/connor-ding.png?v=20260909",
     },
     {
       name: "Jiwon Jeong",
-      detail: "Research summary forthcoming.",
+      detail: "",
       href: "https://www.linkedin.com/in/jiwon-jeong-865b2422b/",
       scholar: scholarSearch("Jiwon Jeong"),
       image: "/people/jiwon-jeong.png",
     },
     {
       name: "Matthew Ho",
-      detail: "Research summary forthcoming.",
+      detail: "",
       href: "https://www.linkedin.com/in/ho-matthew-10",
       scholar: scholarSearch("Matthew Ho"),
       image: "/people/matthew-ho.jpg",
     },
     {
       name: "Naomi Sagan",
-      detail: "Research summary forthcoming.",
+      detail: "",
       href: "https://www.linkedin.com/in/naomisagan/",
       scholar: scholarSearch("Naomi Sagan"),
       image: "/people/naomi-sagan.png?v=20260909",
     },
     {
       name: "Yasmine Omri",
-      detail: "Research summary forthcoming.",
+      detail: "",
       href: "https://tambelab.stanford.edu/people/yasmine-omri",
       scholar: scholarSearch("Yasmine Omri"),
       image: "/people/yasmine-omri.jpg",
@@ -317,7 +357,7 @@ export const people = {
       name: "Hao Kang",
       detail: "Georgia Institute of Technology",
       href: "https://haokang-timmy.github.io/",
-      scholar: scholarSearch("Hao Kang"),
+      scholar: "https://scholar.google.com/citations?user=x63j7HEAAAAJ&hl=en",
       image: "/people/hao-kang.png",
       year: "2025",
     },
@@ -335,7 +375,7 @@ export const people = {
       name: "Amit Yadav",
       detail: "Collaborator · formerly Meta",
       href: "https://sites.google.com/view/amit-yadav/home",
-      scholar: scholarSearch("Amit Kumar Singh Yadav"),
+      scholar: "https://scholar.google.com/citations?user=qxs5pc4AAAAJ&hl=en",
       image: "/people/amit-yadav.jpg",
     },
     {
@@ -349,7 +389,7 @@ export const people = {
       name: "Thierry Tambe",
       detail: "Stanford University",
       href: "https://tambelab.stanford.edu/people/thierry-tambe",
-      scholar: scholarSearch("Thierry Tambe"),
+      scholar: "https://scholar.google.com/citations?user=Sq2uWhYAAAAJ&hl=en",
       image: "/people/thierry-tambe.jpg",
     },
   ] satisfies Person[],

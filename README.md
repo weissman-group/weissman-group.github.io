@@ -33,6 +33,11 @@ npm run build
 
 The static GitHub Pages artifact is generated in `dist/client`.
 
+The build also generates directory index files for the main pages, so both
+`/people` and `/people/` work on GitHub Pages. Each page uses its own trailing-slash
+canonical URL. The generated sitemap covers the main group pages; the CK
+publication retains its separately approved indexing policy.
+
 ## GitHub Pages
 
 The included workflow at `.github/workflows/deploy-pages.yml` builds and deploys the site whenever `main` is updated. In the repository’s **Settings → Pages**, choose **GitHub Actions** as the source.
@@ -42,3 +47,13 @@ Use either an `owner.github.io` repository or a custom domain. The current vinex
 ## Content maintenance
 
 Most editorial content is in `app/site-data.ts`. Before a public launch, confirm the current people roster and teaching schedule with the group; research affiliations change more quickly than publication records.
+
+Student research descriptions are currently blank in `people.phd[].detail` and
+will appear automatically when filled in. A `scholar` link to an exact profile is
+labeled "Scholar"; a Scholar author search is labeled "Search papers."
+
+Publication metadata is kept in the `publications` array in the same file. The
+archive groups selected work by year, currently back to 2022. Venue corrections
+use publisher records, including the Royal Society article DOI
+`10.1098/rsta.2024.0509` and LZMidi's ISIT DOI `10.1109/ISIT63088.2025.11195229`.
+Group announcements are maintained in `app/news/page.tsx`.

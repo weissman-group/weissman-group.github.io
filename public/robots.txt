@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://weissman-group.github.io/sitemap.xml

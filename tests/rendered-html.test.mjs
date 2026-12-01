@@ -132,7 +132,7 @@ test("exports the finished homepage", async () => {
   assert.match(html, /Intelligence/);
   assert.match(html, /Inference/);
   assert.match(html, /Toggle light and dark mode/);
-  assert.match(html, /href="\/news"/);
+  assert.match(html, /href="\/news\/"/);
   assert.doesNotMatch(
     html,
     /WRG \/ I|Three connected modes|Four questions about information|Recent papers|Theory is a team sport/i,
@@ -159,6 +159,11 @@ test("exports every public route", async () => {
     assert.match(html, /Weissman Research Group/);
     assert.match(html, /<main[^>]*id="main-content"/i);
     assert.doesNotMatch(html, /hero-registration|37\.4275|122\.1697|WRG001|WHG001/i);
+    const directoryHtml = await readFile(new URL(`${route}/index.html`, clientRoot), "utf8");
+    assert.equal(directoryHtml, html, `${route}: clean and directory routes must serve the same page`);
+    const canonical = `https://weissman-group.github.io/${route}/`;
+    assert.ok(html.includes(`<link rel="canonical" href="${canonical}"`), `${route}: canonical URL`);
+    assert.ok(html.includes(`<meta property="og:url" content="${canonical}"`), `${route}: sharing URL`);
   }
 });
 
@@ -192,7 +197,9 @@ test("renders the reconciled people directory", async () => {
   assert.match(html, /Founding Director of the Stanford Compression Forum/);
   assert.match(html, /Website<!-- --> ↗/);
   assert.match(html, /LinkedIn<!-- --> ↗/);
-  assert.match(html, /Scholar ↗/);
+  assert.match(html, /Scholar(?:<!-- -->)? ↗/);
+  assert.match(html, /Search papers(?:<!-- -->)? ↗/);
+  assert.doesNotMatch(html, /Research summary forthcoming/);
   for (const portrait of [
     "abhiram-gorle.png",
     "connor-ding.png",
@@ -208,6 +215,7 @@ test("includes GitHub Pages and metadata assets", async () => {
     access(new URL(".nojekyll", clientRoot)),
     access(new URL("og.png", clientRoot)),
     access(new URL("robots.txt", clientRoot)),
+    access(new URL("sitemap.xml", clientRoot)),
     access(
       new URL(
         "papers/gorle-weissman-ksg-poisson-transition-2026.pdf",

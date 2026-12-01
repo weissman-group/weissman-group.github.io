@@ -1,13 +1,13 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "../page-metadata";
 import { PageHeader } from "../site-components";
 import { publications } from "../site-data";
 import { PublicationArchive } from "./publication-archive";
 
-export const metadata: Metadata = {
-  title: "Publications",
-  description:
-    "Selected recent publications from the Weissman Research Group in information theory, learning, systems, and scientific applications.",
-};
+export const metadata = pageMetadata(
+  "Publications",
+  "Selected recent publications from the Weissman Research Group in information theory, learning, systems, and scientific applications.",
+  "/publications/",
+);
 
 export const dynamic = "force-static";
 
@@ -16,13 +16,8 @@ export default function PublicationsPage() {
     <main id="main-content">
       <PageHeader
         compact
-        eyebrow="Publications · Selected recent work"
-        title={
-          <>
-            Results, proofs, and <em>working code.</em>
-          </>
-        }
-        description="Browse a curated selection of recent group work. The archive is organized for people first: search by title, author, venue, or research topic."
+        title="Publications"
+        description="Selected work from 2022 onward. Search by title, author, venue, year, or research area."
       />
 
       <div className="content-section">

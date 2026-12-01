@@ -31,6 +31,9 @@ export function PublicationArchive({
     });
   }, [publications, query, topic]);
 
+  const years = [...new Set(filtered.map(publication => publication.year))]
+    .sort((a, b) => b - a);
+
   return (
     <>
       <div className="filter-panel" role="search">
@@ -61,14 +64,21 @@ export function PublicationArchive({
         </p>
       </div>
 
-      <div className="publication-list">
+      <div className="publication-years">
         {filtered.length ? (
-          filtered.map((publication, index) => (
-            <PublicationRow
-              index={index + 1}
-              key={publication.title}
-              publication={publication}
-            />
+          years.map(year => (
+            <section className="publication-year" key={year} aria-labelledby={`publications-${year}`}>
+              <h2 id={`publications-${year}`}>{year}</h2>
+              <div className="publication-list">
+                {filtered.filter(publication => publication.year === year).map(publication => (
+                  <PublicationRow
+                    index={filtered.indexOf(publication) + 1}
+                    key={publication.title}
+                    publication={publication}
+                  />
+                ))}
+              </div>
+            </section>
           ))
         ) : (
           <p className="empty-state">No papers match those filters.</p>

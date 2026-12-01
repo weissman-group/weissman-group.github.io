@@ -4,18 +4,18 @@ import type { Person, Publication, ResearchArea } from "./site-data";
 import { ThemeToggle } from "./theme-toggle";
 
 const navigation = [
-  { label: "Research", href: "/research" },
-  { label: "People", href: "/people" },
-  { label: "Publications", href: "/publications" },
-  { label: "News", href: "/news" },
-  { label: "Outreach", href: "/outreach" },
-  { label: "Media & press", href: "/media" },
+  { label: "Research", href: "/research/" },
+  { label: "People", href: "/people/" },
+  { label: "Publications", href: "/publications/" },
+  { label: "News", href: "/news/" },
+  { label: "Outreach", href: "/outreach/" },
+  { label: "Media & press", href: "/media/" },
 ];
 
 const moreNavigation = [
-  { label: "Software & patents", href: "/software" },
-  { label: "Contact", href: "/contact" },
-  { label: "Courses", href: "/courses" },
+  { label: "Software & patents", href: "/software/" },
+  { label: "Contact", href: "/contact/" },
+  { label: "Courses", href: "/courses/" },
 ];
 
 export function SiteHeader() {
@@ -94,12 +94,11 @@ export function SiteFooter() {
           <p className="footer-label">Elsewhere</p>
           <a href="https://web.stanford.edu/~tsachy/">Faculty page ↗</a>
           <a href="https://compression.stanford.edu/">Compression Forum ↗</a>
-          <a href="/contact">Contact ↗</a>
+          <a href="/contact/">Contact ↗</a>
         </div>
       </div>
       <div className="footer-bottom">
         <span>© 2026 Stanford University</span>
-        <span className="compiled">Last compiled: September 2026 · Q.E.D.</span>
       </div>
     </footer>
   );
@@ -204,7 +203,7 @@ export function PublicationRow({
         <p className="publication-venue">{publication.venue}</p>
       </div>
       <div className="publication-links">
-        <a href={publication.href}>paper ↗</a>
+        <a href={publication.href}>{publication.kind === "blog" ? "blog" : "paper"} ↗</a>
         {publication.bib ? <a href={publication.bib}>bib ↗</a> : null}
         {publication.code ? <a href={publication.code}>code ↗</a> : null}
       </div>
@@ -252,7 +251,11 @@ export function PeopleGrid({ people }: { people: Person[] }) {
                     {person.href.includes("linkedin.com") ? "LinkedIn" : "Website"} ↗
                   </a>
                 ) : null}
-                {person.scholar ? <a href={person.scholar}>Scholar ↗</a> : null}
+                {person.scholar ? (
+                  <a href={person.scholar}>
+                    {person.scholar.includes("/scholar?") ? "Search papers" : "Scholar"} ↗
+                  </a>
+                ) : null}
               </span>
             </div>
           </article>

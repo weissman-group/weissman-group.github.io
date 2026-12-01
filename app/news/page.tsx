@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "../page-metadata";
 import { PageHeader } from "../site-components";
 
-export const metadata: Metadata = {
-  title: "News",
-  description:
-    "Updates from the Weissman Research Group: people, internships, awards, talks, and new work.",
-};
+export const metadata = pageMetadata(
+  "News",
+  "Updates from the Weissman Research Group: people, internships, awards, talks, and new work.",
+  "/news/",
+);
 
 export const dynamic = "force-static";
 
@@ -46,10 +46,10 @@ const newsItems: NewsItem[] = [
     text: "Congratulations to Aayush on passing his qualifying examinations and becoming a Ph.D. candidate in Electrical Engineering!",
   },
   {
-    date: "Feb 2026",
+    date: "February 2026",
     title: "Information-computation trade-offs in non-linear transforms",
     text: "Congratulations to Connor, Abhiram, Jiwon, and Naomi on the publication of their paper in Philosophical Transactions of the Royal Society A. The paper explores trade-offs between compression efficiency and computational cost, with implications for classification, denoising, and generative AI.",   
-    href: "https://arxiv.org/abs/2506.15948",
+    href: "https://doi.org/10.1098/rsta.2024.0509",
   },
   {
     date: "June 2025",

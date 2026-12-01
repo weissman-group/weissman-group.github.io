@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "../page-metadata";
 import { PageHeader, SectionHeading } from "../site-components";
 
-export const metadata: Metadata = {
-  title: "Software & Patents",
-  description:
-    "Research outputs beyond the paper: implementations, estimators, compression systems, and patented methods.",
-};
+export const metadata = pageMetadata(
+  "Software & Patents",
+  "Research outputs beyond the paper: implementations, estimators, compression systems, and patented methods.",
+  "/software/",
+);
 
 export const dynamic = "force-static";
 
@@ -35,20 +35,15 @@ export default function SoftwarePage() {
     <main id="main-content">
       <PageHeader
         compact
-        eyebrow="Software & patents"
-        title={
-          <>
-            Ideas you can <em>run.</em>
-          </>
-        }
-        description="Research outputs beyond the paper: implementations, estimators, compression systems, and patented methods."
+        title="Software & patents"
+        description="Implementations, estimators, compression systems, and patented methods."
       />
 
       <section className="content-section">
         <SectionHeading
           number="01"
           kicker="Software"
-          title="Research outputs beyond the paper."
+          title="Selected software"
         />
         <div className="output-grid">
           <div className="software-list">

@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "../page-metadata";
 import { PageHeader } from "../site-components";
 
-export const metadata: Metadata = {
-  title: "Contact",
-  description:
-    "Contact Tsachy Weissman and the Weissman Research Group at Stanford University.",
-};
+export const metadata = pageMetadata(
+  "Contact",
+  "Contact Tsachy Weissman and the Weissman Research Group at Stanford University.",
+  "/contact/",
+);
 
 export const dynamic = "force-static";
 

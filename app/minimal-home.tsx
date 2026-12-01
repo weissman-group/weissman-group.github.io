@@ -3,22 +3,22 @@ import { I3Mark } from "./i3-mark";
 const primaryDestinations = [
   {
     title: "Research",
-    href: "/research",
+    href: "/research/",
     icon: "research",
   },
   {
     title: "People",
-    href: "/people",
+    href: "/people/",
     icon: "people",
   },
   {
     title: "Publications",
-    href: "/publications",
+    href: "/publications/",
     icon: "publications",
   },
   {
     title: "News",
-    href: "/news",
+    href: "/news/",
     icon: "news",
   },
 ] as const;
@@ -92,10 +92,10 @@ export default function MinimalHome() {
             scientific systems more capable.
           </p>
           <div className="i3-actions">
-            <a className="i3-primary-action" href="/research">
+            <a className="i3-primary-action" href="/research/">
               Explore our research <span aria-hidden="true">→</span>
             </a>
-            <a className="i3-secondary-action" href="/people">
+            <a className="i3-secondary-action" href="/people/">
               Meet the group
             </a>
           </div>

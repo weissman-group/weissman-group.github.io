@@ -503,6 +503,18 @@ select:focus-visible {
   border-top: 1px solid var(--ink);
 }
 
+.publication-year + .publication-year {
+  margin-top: 52px;
+}
+
+.publication-year > h2 {
+  margin: 0 0 18px;
+  font-family: var(--sans);
+  font-size: 1.4rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
 .publication-row {
   display: grid;
   grid-template-columns: 72px minmax(0, 1fr) 92px;

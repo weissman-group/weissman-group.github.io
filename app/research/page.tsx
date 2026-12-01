@@ -1,12 +1,12 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "../page-metadata";
 import { PageHeader, SectionHeading } from "../site-components";
 import { publications, researchAreas } from "../site-data";
 
-export const metadata: Metadata = {
-  title: "Research",
-  description:
-    "Research in universal information processing, information-computation trade-offs, learning, generation, and scientific data.",
-};
+export const metadata = pageMetadata(
+  "Research",
+  "Research in universal information processing, information-computation trade-offs, learning, generation, and scientific data.",
+  "/research/",
+);
 
 export const dynamic = "force-static";
 
@@ -15,20 +15,15 @@ export default function ResearchPage() {
     <main id="main-content">
       <PageHeader
         compact
-        eyebrow="Research"
-        title={
-          <>
-            Information is the <em>common language.</em>
-          </>
-        }
-        description="Our work begins with fundamental limits and ends with constructive schemes: algorithms, models, and systems that say exactly what the information is worth."
+        title="Research"
+        description="Information theory, compression, learning, inference, and their applications."
       />
 
       <div className="content-section">
         <SectionHeading
           number="01"
           kicker="Research directions"
-          title="Four questions about information."
+          title="Research areas"
         />
         <div className="theorem-box">
           <span className="theorem-label">Guiding problem.</span>

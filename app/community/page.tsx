@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "../page-metadata";
 import { PageHeader, SectionHeading } from "../site-components";
 
-export const metadata: Metadata = {
-  title: "Teaching & Community",
-  description:
-    "Courses, outreach, and community initiatives connected to the Weissman Research Group at Stanford.",
-};
+export const metadata = pageMetadata(
+  "Teaching & Community",
+  "Courses, outreach, and community initiatives connected to the Weissman Research Group at Stanford.",
+  "/community/",
+);
 
 export const dynamic = "force-static";
 
@@ -20,13 +20,13 @@ const courses = [
     code: "EE 276",
     title: "Information Theory",
     term: "Winter",
-    href: "https://explorecourses.stanford.edu/",
+    href: "https://web.stanford.edu/class/ee276/",
   },
   {
     code: "EE 278",
     title: "Probability and Statistical Inference",
     term: "Spring",
-    href: "https://explorecourses.stanford.edu/",
+    href: "https://web.stanford.edu/class/ee278/",
   },
   {
     code: "EE 376C",
@@ -62,20 +62,15 @@ export default function CommunityPage() {
     <main id="main-content">
       <PageHeader
         compact
-        eyebrow="Teaching & community"
-        title={
-          <>
-            Information wants to be <em>shared.</em>
-          </>
-        }
-        description="Courses and programs that move information theory beyond the paper: into classrooms, collaborations, and the wider community."
+        title="Teaching & community"
+        description="Courses, research communities, and outreach programs connected to the group."
       />
 
       <section className="content-section">
         <SectionHeading
           number="01"
           kicker="Teaching"
-          title="From probability to compression."
+          title="Courses"
         />
         <table className="course-table">
           <thead>
@@ -105,7 +100,7 @@ export default function CommunityPage() {
         <SectionHeading
           number="02"
           kicker="Beyond the lab"
-          title="A wider circle of ideas."
+          title="Community initiatives"
         />
         <div className="community-grid">
           {initiatives.map((initiative) => (
@@ -125,7 +120,7 @@ export default function CommunityPage() {
 
       <section className="content-section">
         <div className="theorem-box">
-          <span className="theorem-label">Office hours.</span>
+          <span className="theorem-label">Teaching schedule.</span>
           <p>
             Course schedules change each academic year. Consult Stanford
             ExploreCourses for the authoritative term, room, and enrollment

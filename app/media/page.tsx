@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "../page-metadata";
 import { PageHeader } from "../site-components";
 
-export const metadata: Metadata = {
-  title: "Media & Press",
-  description:
-    "From the mathematics behind HBO’s Silicon Valley to the real-world future of compression.",
-};
+export const metadata = pageMetadata(
+  "Media & Press",
+  "From the mathematics behind HBO’s Silicon Valley to the real-world future of compression.",
+  "/media/",
+);
 
 export const dynamic = "force-static";
 

@@ -1,12 +1,12 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "../page-metadata";
 import { PageHeader, PeopleGrid } from "../site-components";
 import { formerPeople, people } from "../site-data";
 
-export const metadata: Metadata = {
-  title: "People",
-  description:
-    "Students, researchers, visitors, and alumni of the Tsachy Weissman research group at Stanford.",
-};
+export const metadata = pageMetadata(
+  "People",
+  "Students, researchers, visitors, and alumni of the Tsachy Weissman research group at Stanford.",
+  "/people/",
+);
 
 export const dynamic = "force-static";
 
@@ -73,14 +73,14 @@ export default function PeoplePage() {
           </div>
 
           <div className="roster-group">
-            <h3>Visiting students</h3>
-            <PeopleGrid people={people.visitors} />
-          </div>
-
-          <div className="roster-group">
             <h3>Collaborators</h3>
             <PeopleGrid people={people.collaborators} />
           </div>
+        </section>
+
+        <section className="roster-section" aria-labelledby="visiting-students">
+          <h2 id="visiting-students">Visiting students</h2>
+          <PeopleGrid people={people.visitors} />
         </section>
 
         <section className="former-directory" aria-labelledby="former-members">

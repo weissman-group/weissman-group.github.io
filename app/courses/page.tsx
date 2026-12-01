@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "../page-metadata";
 import { PageHeader, SectionHeading } from "../site-components";
 
-export const metadata: Metadata = {
-  title: "Courses",
-  description:
-    "A sequence from probability and information theory to universal compression and modern applications.",
-};
+export const metadata = pageMetadata(
+  "Courses",
+  "A sequence from probability and information theory to universal compression and modern applications.",
+  "/courses/",
+);
 
 export const dynamic = "force-static";
 
@@ -20,13 +20,13 @@ const courses = [
     code: "EE 276",
     title: "Information Theory",
     term: "Winter",
-    href: "https://explorecourses.stanford.edu/",
+    href: "https://web.stanford.edu/class/ee276/",
   },
   {
     code: "EE 278",
     title: "Probability and Statistical Inference",
     term: "Spring",
-    href: "https://explorecourses.stanford.edu/",
+    href: "https://web.stanford.edu/class/ee278/",
   },
   {
     code: "EE 376C",
@@ -41,17 +41,12 @@ export default function CoursesPage() {
     <main id="main-content">
       <PageHeader
         compact
-        eyebrow="Courses"
-        title={
-          <>
-            From probability to <em>compression.</em>
-          </>
-        }
-        description="A sequence from probability and information theory to universal compression and modern applications."
+        title="Courses"
+        description="Selected courses taught by Tsachy Weissman."
       />
 
       <section className="content-section">
-        <SectionHeading number="01" kicker="Teaching" title="At the board." />
+        <SectionHeading number="01" kicker="Teaching" title="Course links" />
         <table className="course-table">
           <thead>
             <tr>
@@ -78,11 +73,9 @@ export default function CoursesPage() {
 
       <section className="content-section">
         <div className="theorem-box">
-          <span className="theorem-label">Office hours.</span>
+          <span className="theorem-label">Teaching schedule.</span>
           <p>
-            Course schedules change each academic year. Consult Stanford
-            ExploreCourses for the authoritative term, room, and enrollment
-            details.
+            For current teaching, see <a href="https://web.stanford.edu/~tsachy/teaching.html">Tsachy’s teaching page</a>. Check <a href="https://explorecourses.stanford.edu/">Stanford ExploreCourses</a> for term and enrollment details.
           </p>
         </div>
       </section>

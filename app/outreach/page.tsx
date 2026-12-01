@@ -1,15 +1,20 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "../page-metadata";
 import { PageHeader } from "../site-components";
 
-export const metadata: Metadata = {
-  title: "Outreach",
-  description:
-    "Programs that invite new communities into information science, research, and public conversation.",
-};
+export const metadata = pageMetadata(
+  "Outreach",
+  "Programs that invite new communities into information science, research, and public conversation.",
+  "/outreach/",
+);
 
 export const dynamic = "force-static";
 
 const initiatives = [
+  {
+    title: "Stanford Information Theory Forum",
+    text: "Seminars and discussions on information theory and related research.",
+    href: "https://web.stanford.edu/group/it-forum/colloquium.html",
+  },
   {
     title: "Stanford Compression Forum",
     text: "A cross-disciplinary community connecting compression research, practice, and emerging applications.",
