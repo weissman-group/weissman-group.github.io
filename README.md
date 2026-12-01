@@ -4,11 +4,11 @@ A formal research-group website for Tsachy Weissman’s group at Stanford, organ
 
 ## Pages
 
-- Home — I³ identity, mission, and primary navigation
+- Home — three-line research identity, a short introduction, and selected projects
 - Research — four research pillars with selected papers
 - People — PI, advisees, affiliates, visitors, and selected alumni
 - Publications — searchable and filterable recent-work archive
-- News — group-member updates, awards, talks, and internships
+- News & press — group-member updates, awards, talks, internships, and selected coverage
 - Software & Patents — implementations, estimators, and patent archive
 - Courses — teaching and current course links
 - Outreach — Compression Forum, STEM to SHTEM, and related initiatives
@@ -57,3 +57,7 @@ archive groups selected work by year, currently back to 2022. Venue corrections
 use publisher records, including the Royal Society article DOI
 `10.1098/rsta.2024.0509` and LZMidi's ISIT DOI `10.1109/ISIT63088.2025.11195229`.
 Group announcements are maintained in `app/news/page.tsx`.
+Homepage projects are in `app/minimal-home.tsx`. Press coverage is shared between
+News & press and the existing Media archive in `app/press-coverage.tsx`.
+The homepage uses locally hosted Baskervville; body text and navigation use
+locally hosted Source Sans 3. Font licenses are included in `public/fonts/`.

@@ -1,9 +1,10 @@
 import { pageMetadata } from "../page-metadata";
+import { PressCoverage } from "../press-coverage";
 import { PageHeader } from "../site-components";
 
 export const metadata = pageMetadata(
-  "News",
-  "Updates from the Weissman Research Group: people, internships, awards, talks, and new work.",
+  "News & press",
+  "Group updates, awards, talks, internships, and selected press coverage of the Weissman Research Group.",
   "/news/",
 );
 
@@ -81,9 +82,11 @@ export default function NewsPage() {
     <main id="main-content">
       <PageHeader
         compact
-        title="News"
-        description="Updates about group members, awards, talks, internships, and new work."
-      />
+        title="News & press"
+        description="Group updates, new work, and selected press coverage."
+      >
+        <a className="text-link" href="#press-coverage">Jump to press coverage ↓</a>
+      </PageHeader>
 
       <section className="content-section editorial-page">
         <div className="editorial-intro">
@@ -127,6 +130,7 @@ export default function NewsPage() {
           </div>
         )}
       </section>
+      <PressCoverage />
     </main>
   );
 }
