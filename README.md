@@ -4,7 +4,7 @@ A formal research-group website for Tsachy Weissman’s group at Stanford, organ
 
 ## Pages
 
-- Home — I³ identity, mission, and primary navigation
+- Home — three-line research identity, group introduction, and collapsible Selected Work
 - Research — four research pillars with selected papers
 - People — PI, advisees, affiliates, visitors, and selected alumni
 - Publications — searchable and filterable recent-work archive
@@ -49,11 +49,15 @@ Use either an `owner.github.io` repository or a custom domain. The current vinex
 Most editorial content is in `app/site-data.ts`. Before a public launch, confirm the current people roster and teaching schedule with the group; research affiliations change more quickly than publication records.
 
 Student research descriptions are currently blank in `people.phd[].detail` and
-will appear automatically when filled in. A `scholar` link to an exact profile is
-labeled "Scholar"; a Scholar author search is labeled "Search papers."
+will appear automatically when filled in. All Google Scholar links are labeled
+"Scholar"; entries without a confirmed profile retain their Scholar author-search URL.
 
 Publication metadata is kept in the `publications` array in the same file. The
 archive groups selected work by year, currently back to 2022. Venue corrections
 use publisher records, including the Royal Society article DOI
 `10.1098/rsta.2024.0509` and LZMidi's ISIT DOI `10.1109/ISIT63088.2025.11195229`.
 Group announcements are maintained in `app/news/page.tsx`.
+Homepage selections and their full citations are in `app/minimal-home.tsx`.
+The headline uses locally hosted Baskervville, navigation and body copy use
+Source Sans 3, and the motto uses Newsreader italic. Font licenses are included
+in `public/fonts/`.

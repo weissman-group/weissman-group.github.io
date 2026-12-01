@@ -125,9 +125,16 @@ test("exports the finished homepage", async () => {
   const html = await readRoute();
 
   assert.match(html, /<title>Weissman Research Group · Stanford University<\/title>/i);
-  assert.match(html, /The science of/);
+  assert.match(html, /The science of information: from first principles to useful systems\./);
   assert.match(html, /Weissman Research Group/);
-  assert.match(html, /Explore our research/);
+  assert.match(html, /We study how information is represented, learned, compressed, and recovered/);
+  assert.match(html, /<details class="home-work" open/);
+  assert.match(html, /Selected Work/);
+  assert.match(html, /Shubham Chandak, Kedar Tatwawadi, Idoia Ochoa, Mikel Hernaez, and Tsachy Weissman/);
+  const selectedWork = html.match(/<details class="home-work"[\s\S]*?<\/details>/)?.[0];
+  assert.ok(selectedWork);
+  assert.doesNotMatch(selectedWork, /et al\.|Chandak et|Ding et/);
+  assert.match(selectedWork, /pp\. 2674–2676/);
   assert.match(html, /Information/);
   assert.match(html, /Intelligence/);
   assert.match(html, /Inference/);
@@ -135,7 +142,7 @@ test("exports the finished homepage", async () => {
   assert.match(html, /href="\/news\/"/);
   assert.doesNotMatch(
     html,
-    /WRG \/ I|Three connected modes|Four questions about information|Recent papers|Theory is a team sport/i,
+    /WRG \/ I|Three connected modes|Four questions about information|Recent papers|Theory is a team sport|Explore our research|Meet the group|i3-destinations|How many bits do we need/i,
   );
   assert.match(html, /property="og:image"/i);
   assert.doesNotMatch(html, /codex-preview|react-loading-skeleton|Starter Project/i);
@@ -198,7 +205,7 @@ test("renders the reconciled people directory", async () => {
   assert.match(html, /Website<!-- --> ↗/);
   assert.match(html, /LinkedIn<!-- --> ↗/);
   assert.match(html, /Scholar(?:<!-- -->)? ↗/);
-  assert.match(html, /Search papers(?:<!-- -->)? ↗/);
+  assert.doesNotMatch(html, /Search papers/);
   assert.doesNotMatch(html, /Research summary forthcoming/);
   for (const portrait of [
     "abhiram-gorle.png",
@@ -216,6 +223,9 @@ test("includes GitHub Pages and metadata assets", async () => {
     access(new URL("og.png", clientRoot)),
     access(new URL("robots.txt", clientRoot)),
     access(new URL("sitemap.xml", clientRoot)),
+    access(new URL("fonts/baskervville-latin-400.woff2", clientRoot)),
+    access(new URL("fonts/source-sans-3-latin-variable.woff2", clientRoot)),
+    access(new URL("fonts/newsreader-latin-italic-400.woff2", clientRoot)),
     access(
       new URL(
         "papers/gorle-weissman-ksg-poisson-transition-2026.pdf",

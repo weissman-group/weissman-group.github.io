@@ -253,7 +253,7 @@ export function PeopleGrid({ people }: { people: Person[] }) {
                 ) : null}
                 {person.scholar ? (
                   <a href={person.scholar}>
-                    {person.scholar.includes("/scholar?") ? "Search papers" : "Scholar"} ↗
+                    Scholar ↗
                   </a>
                 ) : null}
               </span>

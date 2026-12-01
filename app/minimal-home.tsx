@@ -1,116 +1,120 @@
 import { I3Mark } from "./i3-mark";
 
-const primaryDestinations = [
+// Editorial starting point for the preview; full author lists are intentional.
+const selectedWork = [
   {
-    title: "Research",
-    href: "/research/",
-    icon: "research",
+    title: "GaussianVision: Vision-Language Alignment from Compressed Image Representations using 2D Gaussian Splatting",
+    authors: "Yasmine Omri, Connor Ding, Tsachy Weissman, and Thierry Tambe",
+    venue: "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    details: "pp. 14926–14935",
+    year: 2026,
+    href: "https://openaccess.thecvf.com/content/CVPR2026/html/Omri_GaussianVision_Vision-Language_Alignment_from_Compressed_Image_Representations_using_2D_Gaussian_CVPR_2026_paper.html",
+    finding: "Compact Gaussian representations of images support vision–language learning without starting from full pixel arrays.",
   },
   {
-    title: "People",
-    href: "/people/",
-    icon: "people",
+    title: "Information, Estimation, and Prediction for Discrete Memoryless Channels via Poissonization",
+    authors: "Abhiram Gorle and Tsachy Weissman",
+    venue: "Preprint",
+    details: "arXiv:2610.27737",
+    year: 2026,
+    href: "https://arxiv.org/abs/2610.27737",
+    finding: "A Poisson observation budget connects information gain with the optimal relative-entropy prediction loss.",
   },
   {
-    title: "Publications",
-    href: "/publications/",
-    icon: "publications",
+    title: "Agent Memory: Characterization and System Implications of Stateful Long-Horizon Workloads",
+    authors: "Yasmine Omri, Ziyu Gan, Zachary Broveak, Robin Geens, Zexue He, Alex Pentland, Marian Verhelst, Tsachy Weissman, and Thierry Tambe",
+    venue: "Preprint",
+    details: "arXiv:2606.06448",
+    year: 2026,
+    href: "https://arxiv.org/abs/2606.06448",
+    finding: "Measuring how memory-system design shifts the costs of storing, retrieving, and using an agent’s history.",
   },
   {
-    title: "News",
-    href: "/news/",
-    icon: "news",
+    title: "A Bit, Too Many Proofs? Our Journey Through the Courtade–Kumar Conjecture",
+    authors: "Matthew Ho, Abhiram Gorle, and Tsachy Weissman",
+    venue: "Research blog",
+    details: "",
+    year: 2026,
+    href: "/ck/",
+    finding: "An account of our AI-assisted work on the conjecture, accompanied by an interactive proof guide.",
   },
-] as const;
-
-function DestinationIcon({
-  kind,
-}: {
-  kind: (typeof primaryDestinations)[number]["icon"];
-}) {
-  return (
-    <svg
-      aria-hidden="true"
-      className="i3-destination-icon"
-      fill="none"
-      viewBox="0 0 32 32"
-    >
-      {kind === "research" ? (
-        <>
-          <circle cx="11" cy="11" r="5.5" />
-          <path d="m15 15 5 5M18.5 24.5h7M22 21v7" />
-        </>
-      ) : null}
-      {kind === "people" ? (
-        <>
-          <circle cx="12" cy="10" r="4" />
-          <circle cx="22" cy="12" r="3" />
-          <path d="M4.5 26c.7-5 3.2-7.5 7.5-7.5s6.8 2.5 7.5 7.5M18 19.5c4.9-.8 7.9 1.3 8.7 6.5" />
-        </>
-      ) : null}
-      {kind === "publications" ? (
-        <>
-          <path d="M7 4.5h13l5 5V27.5H7z" />
-          <path d="M20 4.5v5h5M11 15h10M11 19h10M11 23h6" />
-        </>
-      ) : null}
-      {kind === "news" ? (
-        <>
-          <path d="M5 8.5h22v17H5zM9 13h7v6H9zM19 13h4M19 17h4M9 22h14" />
-          <path d="M8 5h16" />
-        </>
-      ) : null}
-    </svg>
-  );
-}
+  {
+    title: "ItDPDM: Information-Theoretic Discrete Poisson Diffusion Model",
+    authors: "Sagnik Bhattacharya, Abhiram Gorle, Ahsan Bilal, Connor Ding, Amit Kumar Singh Yadav, and Tsachy Weissman",
+    venue: "Advances in Neural Information Processing Systems",
+    details: "vol. 38",
+    year: 2025,
+    href: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/1021014b8c5a9008fc245736a1b73d7e-Abstract-Conference.html",
+    finding: "A fully discrete Poisson diffusion model with an exact relationship between its reconstruction loss and data likelihood.",
+  },
+  {
+    title: "LZMidi: Compression-Based Symbolic Music Generation",
+    authors: "Connor Ding, Abhiram Gorle, Sagnik Bhattacharya, Divija Hasteer, Naomi Sagan, and Tsachy Weissman",
+    venue: "IEEE International Symposium on Information Theory",
+    details: "",
+    year: 2025,
+    href: "https://doi.org/10.1109/ISIT63088.2025.11195229",
+    finding: "Universal compression provides a lightweight model for generating symbolic music on standard CPUs.",
+  },
+  {
+    title: "SPRING: a next-generation compressor for FASTQ data",
+    authors: "Shubham Chandak, Kedar Tatwawadi, Idoia Ochoa, Mikel Hernaez, and Tsachy Weissman",
+    venue: "Bioinformatics",
+    details: "vol. 35, no. 15, pp. 2674–2676",
+    year: 2019,
+    href: "https://doi.org/10.1093/bioinformatics/bty1015",
+    finding: "On a human whole-genome dataset, SPRING compressed 195 GB of sequencing data to under 7 GB with lossless compression.",
+  },
+];
 
 export default function MinimalHome() {
   return (
-    <main id="main-content" className="i3-home">
-      <section className="i3-hero" aria-labelledby="i3-title">
-        <div className="i3-hero-copy">
-          <div className="i3-heading-lockup">
-            <h1 id="i3-title">
-              <span>Information,</span>
-              <span>Intelligence</span>
-              <span>&amp; Inference</span>
-            </h1>
-          </div>
+    <main id="main-content" className="group-home">
+      <section className="group-home-hero" aria-labelledby="home-title">
+        <div className="home-copy">
+          <h1 id="home-title" className="group-home-title">
+            <span>Information,</span>
+            <span>Intelligence</span>
+            <span>&amp; Inference</span>
+          </h1>
         </div>
-
-        <div className="i3-hero-mark">
+        <div className="home-diagram">
           <I3Mark />
         </div>
-
-        <div className="i3-hero-details">
-          <p className="i3-thesis">
+        <div className="home-statement">
+          <p className="home-motto">
             The science of information: from first principles to useful systems.
           </p>
-          <p className="i3-description">
+          <p className="group-home-intro">
             We study how information is represented, learned, compressed, and
             recovered, and how those principles can make intelligent and
             scientific systems more capable.
           </p>
-          <div className="i3-actions">
-            <a className="i3-primary-action" href="/research/">
-              Explore our research <span aria-hidden="true">→</span>
-            </a>
-            <a className="i3-secondary-action" href="/people/">
-              Meet the group
-            </a>
-          </div>
         </div>
-
-        <nav className="i3-destinations" aria-label="Explore the group">
-          {primaryDestinations.map((destination) => (
-            <a href={destination.href} key={destination.href}>
-              <DestinationIcon kind={destination.icon} />
-              <strong>{destination.title}</strong>
-              <span className="i3-destination-arrow" aria-hidden="true">↗</span>
-            </a>
-          ))}
-        </nav>
       </section>
+
+      <details className="home-work" open>
+        <summary className="home-work-toggle">
+          <h2>Selected Work</h2>
+          <span className="home-work-toggle-icon" aria-hidden="true" />
+        </summary>
+        <ol className="home-work-list">
+          {selectedWork.map((work) => (
+            <li className="home-work-item" key={work.href}>
+              <article>
+                <h3><a href={work.href}>{work.title}</a></h3>
+                <p className="home-work-finding">{work.finding}</p>
+                <p className="home-work-authors">{work.authors}.</p>
+                <p className="home-work-meta">
+                  <cite>{work.venue}</cite>
+                  {work.details ? <>, {work.details}</> : null}
+                  , <time dateTime={String(work.year)}>{work.year}</time>.
+                </p>
+              </article>
+            </li>
+          ))}
+        </ol>
+      </details>
     </main>
   );
 }

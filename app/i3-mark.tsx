@@ -30,7 +30,7 @@ export function I3Mark({
       <desc id={descriptionId}>
         A geometric word tree sharing the prefix in. One branch completes
         intelligence; a second adds f and then branches to information and
-        inference.
+        inference. The path through in, f, and erence is highlighted in red.
       </desc>
 
       <g
@@ -49,12 +49,17 @@ export function I3Mark({
           stroke="var(--i3-accent, #b1040e)"
           strokeWidth="2.2"
         />
+        <path
+          d="M330 245H398L462 299H492"
+          stroke="var(--i3-accent, #b1040e)"
+          strokeWidth="2.2"
+        />
 
         <circle cx="218" cy="180" fill="var(--i3-accent, #b1040e)" r="3.5" stroke="none" />
         <circle cx="398" cy="245" fill="var(--i3-accent, #b1040e)" r="3.5" stroke="none" />
         <circle cx="342" cy="91" fill="currentColor" r="2.6" stroke="none" />
         <circle cx="492" cy="201" fill="currentColor" r="2.6" stroke="none" />
-        <circle cx="492" cy="299" fill="currentColor" r="2.6" stroke="none" />
+        <circle cx="492" cy="299" fill="var(--i3-accent, #b1040e)" r="2.6" stroke="none" />
 
         <rect height="70" rx="4" width="106" x="46" y="145" opacity="0.82" strokeWidth="1.6" />
         <circle
@@ -74,6 +79,7 @@ export function I3Mark({
           textAnchor="middle"
           x="100"
           y="193"
+          fill="var(--i3-accent, #b1040e)"
         >
           in
         </text>
@@ -84,6 +90,7 @@ export function I3Mark({
           textAnchor="middle"
           x="307"
           y="257"
+          fill="var(--i3-accent, #b1040e)"
         >
           f
         </text>
@@ -115,6 +122,7 @@ export function I3Mark({
           letterSpacing="-0.6"
           x="511"
           y="311"
+          fill="var(--i3-accent, #b1040e)"
         >
           erence
         </text>
