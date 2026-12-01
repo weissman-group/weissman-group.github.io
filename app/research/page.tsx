@@ -1,73 +1,84 @@
 import { pageMetadata } from "../page-metadata";
-import { PageHeader, SectionHeading } from "../site-components";
-import { publications, researchAreas } from "../site-data";
+import {
+  researchDirections,
+  researchIntroduction,
+  researchReferences,
+  type ResearchProject,
+} from "./research-content";
 
 export const metadata = pageMetadata(
   "Research",
-  "Research in universal information processing, information-computation trade-offs, learning, generation, and scientific data.",
+  "Universal information processing, information and computation, generative and multimodal models, and scientific data and sensing.",
   "/research/",
 );
 
 export const dynamic = "force-static";
 
+function Project({ project }: { project: ResearchProject }) {
+  const primary = project.primary ? researchReferences[project.primary] : undefined;
+
+  return (
+    <article className="research-project" id={project.id}>
+      <h3>
+        {primary ? (
+          <a href={primary.href} title={primary.publication?.title}>
+            {project.title}
+          </a>
+        ) : project.title}
+      </h3>
+      <p>{project.description}</p>
+      {project.links?.length ? (
+        <div className="research-project-links" aria-label={`${project.title} links`}>
+          {project.links.map((id, index) => {
+            const paper = researchReferences[id];
+            return (
+              <span key={id}>
+                {index > 0 ? <span className="research-link-separator" aria-hidden="true"> · </span> : null}
+                <a href={paper.href} title={paper.publication?.title}>{paper.label}</a>
+              </span>
+            );
+          })}
+        </div>
+      ) : null}
+    </article>
+  );
+}
+
 export default function ResearchPage() {
   return (
-    <main id="main-content">
-      <PageHeader
-        compact
-        title="Research"
-        description="Information theory, compression, learning, inference, and their applications."
-      />
+    <main id="main-content" className="research-page">
+      <header className="research-intro">
+        <h1>Research</h1>
+        <p className="research-guiding-label">Guiding problem</p>
+        <p>{researchIntroduction}</p>
+      </header>
 
-      <div className="content-section">
-        <SectionHeading
-          number="01"
-          kicker="Research directions"
-          title="Research areas"
-        />
-        <div className="theorem-box">
-          <span className="theorem-label">Guiding problem.</span>
-          <p>
-            Given data, a task, and a constraint, what is the smallest
-            representation that preserves what matters—and how close can a
-            practical method get?
-          </p>
-        </div>
-
-        {researchAreas.map((area) => {
-          const selected = area.selectedTitles
-            .map((title) => publications.find((paper) => paper.title === title))
-            .filter((paper) => paper !== undefined);
-
-          return (
-            <section className="research-detail" id={area.slug} key={area.slug}>
-              <span className="roman" aria-hidden="true">
-                {area.number}
-              </span>
-              <div>
-                <h2>{area.title}</h2>
-                <p className="research-question">{area.question}</p>
-                <p>{area.summary}</p>
-                <ul className="topic-list">
-                  {area.topics.map((topic) => (
-                    <li key={topic}>{topic}</li>
-                  ))}
-                </ul>
+      {researchDirections.map((area) => (
+        <section
+          className="research-area"
+          id={area.slug}
+          aria-labelledby={`${area.slug}-title`}
+          key={area.slug}
+        >
+          <div className="research-area-intro">
+            <h2 id={`${area.slug}-title`}>{area.title}</h2>
+            {area.question ? <p className="research-area-question">{area.question}</p> : null}
+            <p>{area.introduction}</p>
+          </div>
+          <div className="research-projects">
+            {area.projects.map((project) => <Project key={project.id} project={project} />)}
+          </div>
+          {area.related?.length ? (
+            <aside className="research-related" aria-label="Related work on estimation">
+              <p className="research-related-label">Related work on estimation</p>
+              <div className="research-projects">
+                {area.related.map((project) => <Project key={project.id} project={project} />)}
               </div>
-              <aside className="selected-papers" aria-label="Selected papers">
-                <p className="eyebrow">Selected papers</p>
-                <ol>
-                  {selected.map((paper) => (
-                    <li key={paper.title}>
-                      <a href={paper.href}>{paper.title}</a>
-                    </li>
-                  ))}
-                </ol>
-              </aside>
-            </section>
-          );
-        })}
-      </div>
+            </aside>
+          ) : null}
+        </section>
+      ))}
+      <p className="research-all-publications"><a href="/publications/">All publications</a></p>
     </main>
   );
 }

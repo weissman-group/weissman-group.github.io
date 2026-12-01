@@ -1,6 +1,212 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap");
 @import "tailwindcss";
 
+/* Research preview: one reading column, with shared publication references. */
+.research-page {
+  width: min(920px, var(--page));
+  margin: 0 auto;
+  padding: 44px 0 64px;
+  font-family: var(--sans);
+  font-size: 18px;
+  letter-spacing: normal;
+  line-height: 28px;
+}
+
+.research-page .research-intro {
+  padding-bottom: 32px;
+}
+
+.research-page .research-intro h1 {
+  margin: 0;
+  font-family: "Baskervville", var(--serif);
+  font-size: 64px;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+}
+
+.research-page .research-intro .research-guiding-label {
+  margin: 20px 0 6px;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.research-page .research-intro > p:last-child {
+  max-width: 68ch;
+  margin: 0;
+  font-size: 18px;
+  letter-spacing: normal;
+  line-height: 28px;
+}
+
+.research-page .research-area {
+  display: block;
+  padding: 36px 0 40px;
+  border-top: 1px solid var(--hairline);
+  scroll-margin-top: 100px;
+}
+
+.research-page .research-area:first-of-type {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.research-page .research-area-intro h2 {
+  margin: 0;
+  font-family: "Baskervville", var(--serif);
+  font-size: 38px;
+  font-weight: 400;
+  letter-spacing: -0.018em;
+  line-height: 1.15;
+}
+
+.research-page .research-area-intro > p {
+  max-width: 68ch;
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: 28px;
+}
+
+.research-page .research-area-intro > .research-area-question {
+  margin-top: 16px;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.research-page .research-area-intro > .research-area-question + p {
+  margin-top: 8px;
+}
+
+.research-page .research-projects {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: 24px;
+  margin: 24px 0 0;
+  padding: 0;
+}
+
+.research-page .research-project {
+  max-width: 68ch;
+  min-width: 0;
+  scroll-margin-top: 100px;
+}
+
+.research-page .research-project h3 {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 28px;
+  overflow-wrap: anywhere;
+}
+
+.research-page .research-project h3 a {
+  color: var(--cardinal);
+  text-decoration: none;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.research-page .research-project h3 a:hover {
+  text-decoration: underline;
+}
+
+.research-page a:focus-visible {
+  outline: 2px solid var(--cardinal);
+  outline-offset: 4px;
+  border-radius: 1px;
+  text-decoration: underline;
+}
+
+.research-page .research-project > p {
+  margin: 8px 0 0;
+  font-family: var(--sans);
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: 28px;
+}
+
+.research-page .research-project-links {
+  margin-top: 8px;
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.research-page .research-project-links a {
+  color: var(--cardinal);
+  text-decoration-thickness: 1px;
+}
+
+.research-link-separator {
+  padding: 0 3px;
+  color: var(--muted);
+}
+
+.research-page .research-related {
+  margin-top: 32px;
+}
+
+.research-page .research-related-label {
+  margin: 0;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.research-page .research-related .research-projects {
+  margin-top: 16px;
+}
+
+.research-page .research-all-publications {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 18px;
+  line-height: 28px;
+}
+
+.research-page .research-all-publications a {
+  color: var(--cardinal);
+}
+
+@media (max-width: 820px) {
+  .research-page .research-intro h1 {
+    font-size: 52px;
+  }
+
+  .research-page .research-area-intro h2 {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 680px) {
+  .research-page {
+    padding-top: 28px;
+    padding-bottom: 44px;
+  }
+
+  .research-page .research-intro .research-guiding-label {
+    margin-top: 16px;
+  }
+
+  .research-page .research-area {
+    padding: 30px 0 34px;
+  }
+
+}
+
 @font-face {
   font-family: "Newsreader";
   src: url("/fonts/newsreader-latin-italic-400.woff2") format("woff2");

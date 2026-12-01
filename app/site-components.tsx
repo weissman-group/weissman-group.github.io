@@ -81,7 +81,7 @@ export function SiteFooter() {
           <p className="footer-group-name">Weissman Research Group</p>
         </div>
         <div>
-          <p className="footer-label">Find us</p>
+          <p className="footer-label"><a href="/contact/">Contact ↗</a></p>
           <address>
             Packard Building, Room 256
             <br />
@@ -92,9 +92,8 @@ export function SiteFooter() {
         </div>
         <div>
           <p className="footer-label">Elsewhere</p>
-          <a href="https://web.stanford.edu/~tsachy/">Faculty page ↗</a>
+          <a href="https://web.stanford.edu/~tsachy/">Tsachy Weissman ↗</a>
           <a href="https://compression.stanford.edu/">Compression Forum ↗</a>
-          <a href="/contact/">Contact ↗</a>
         </div>
       </div>
       <div className="footer-bottom">
