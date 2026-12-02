@@ -128,8 +128,9 @@ test("exports the finished homepage", async () => {
   assert.match(html, /The science of information: from first principles to useful systems\./);
   assert.match(html, /Weissman Research Group/);
   assert.match(html, /We study how information is represented, learned, compressed, and recovered/);
-  assert.match(html, /<details class="home-work" open/);
-  assert.match(html, /Selected Work/);
+  assert.match(html, /<details class="home-work">/);
+  assert.doesNotMatch(html, /<details class="home-work"[^>]*\bopen\b/);
+  assert.match(html, /<h2>Some selected work<\/h2>/);
   assert.match(html, /Shubham Chandak, Kedar Tatwawadi, Idoia Ochoa, Mikel Hernaez, and Tsachy Weissman/);
   const selectedWork = html.match(/<details class="home-work"[\s\S]*?<\/details>/)?.[0];
   assert.ok(selectedWork);

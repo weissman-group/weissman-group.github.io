@@ -93,9 +93,9 @@ export default function MinimalHome() {
         </div>
       </section>
 
-      <details className="home-work" open>
+      <details className="home-work">
         <summary className="home-work-toggle">
-          <h2>Selected Work</h2>
+          <h2>Some selected work</h2>
           <span className="home-work-toggle-icon" aria-hidden="true" />
         </summary>
         <ol className="home-work-list">
