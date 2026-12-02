@@ -4058,6 +4058,17 @@ a.editorial-row:hover .editorial-arrow {
   font-style: italic;
 }
 
+.home-work-meta a {
+  color: var(--cardinal);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.home-work-meta a:focus-visible {
+  outline: 2px solid var(--cardinal);
+  outline-offset: 3px;
+}
+
 .site-header .mobile-navigation nav {
   font-family: var(--sans);
   font-size: 15px;
