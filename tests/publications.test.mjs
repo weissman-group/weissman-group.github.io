@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
 import { publicationBibliography, publicationBibTeX, publicationVersions } from "../tools/publication-bibtex.mjs";
-import { publicationSortDate, sortPublications } from "../app/publications/publication-order.mjs";
+import { isOtherWriting, publicationSortDate, sortPublications } from "../app/publications/publication-order.mjs";
 
 const catalog = JSON.parse(await readFile(new URL("../app/publications/publications.json", import.meta.url), "utf8"));
 const output = new URL("../dist/client/", import.meta.url);
@@ -113,7 +113,7 @@ test("Tokenizers and non-linear transforms retain the requested equal-contributi
 test("years and entries are chronological, preferring publication/conference dates to preprint dates", () => {
   const sorted = sortPublications(catalog);
   const rendered = [...main.matchAll(/data-publication-id="([^"]+)"/g)].map((match) => match[1]);
-  assert.deepEqual(rendered, sorted.map((paper) => paper.id));
+  assert.deepEqual(rendered, [...sorted.filter((paper) => !isOtherWriting(paper)), ...sorted.filter(isOtherWriting)].map((paper) => paper.id));
   for (const year of [2021, 2022, 2023, 2024, 2025, 2026]) {
     const dates = sorted.filter((paper) => paper.year === year).map(publicationSortDate);
     assert.deepEqual(dates, [...dates].sort().reverse(), String(year));
@@ -139,11 +139,85 @@ test("publisher metadata replaces stale author names, DOI and venue labels", () 
   assert.equal(winFast.type, "conference");
   assert.equal(winFast.year, 2025);
   assert.equal(winFast.volume, "38");
+  assert.equal(winFast.pages, "150862–150884");
+  assert.equal(catalog.find((p) => p.title.startsWith("ItDPDM:")).pages, "10860–10915");
   assert.equal(winFast.code, "https://github.com/HaoKang-Timmy/LatencySensitiveBench");
   const genomics = catalog.find((p) => p.title === "Genomic Data Classification via Universal Compression");
   assert.equal(genomics.type, "preprint");
   assert.equal(genomics.venue, "Research Square");
   assert.ok(!catalog.some((p) => p.venue === "ISMB/ECCB"));
+});
+
+test("the approved pangenome journal article preserves its byline and the related preprint", () => {
+  const paper = catalog.find((item) => item.id === "lee-2023-pan-conserved-segment-tags");
+  assert.ok(paper);
+  assert.equal(paper.doi, "10.1016/j.crmeth.2023.100543");
+  assert.equal(paper.venue, "Cell Reports Methods");
+  assert.equal(paper.date, "2023-08-02");
+  assert.equal(paper.articleNumber, "100543");
+  assert.deepEqual(paper.authors, ["HoJoon Lee", "Stephanie U. Greer", "Dmitri S. Pavlichin", "Bo Zhou", "Alexander E. Urban", "Tsachy Weissman", "Human Pangenome Reference Consortium", "Hanlee P. Ji"]);
+  const preprint = catalog.find((item) => item.id === "lee-2022-thehumanpangenomessequenceconservationrevealsa");
+  assert.ok(preprint, "do not discard a preprint without a confirmed version relationship");
+  assert.ok(preprint.authors.includes("Christopher R. Hughes"));
+  assert.equal(paper.relatedLinks[0].href, preprint.href);
+  assert.equal(preprint.relatedLinks[0].href, paper.href);
+  assert.match(publicationBibTeX(paper), /and \{Human Pangenome Reference Consortium\}/);
+});
+
+test("magazine writing and meeting abstracts are clearly separate from research publications", () => {
+  const other = main.match(/<details class="bibliography-other"[\s\S]*?<\/details>/)?.[0];
+  assert.ok(other);
+  assert.match(other, /^<details class="bibliography-other">/);
+  assert.match(other, /Other writing and presentations/);
+  assert.equal(catalog.filter(isOtherWriting).length, 2);
+  assert.match(other, /Magazine article\./);
+  assert.match(other, /Meeting abstract\./);
+  const research = main.replace(other, "");
+  for (const paper of catalog.filter(isOtherWriting)) {
+    assert.ok(other.includes(`data-publication-id="${paper.id}"`));
+    assert.ok(!research.includes(`data-publication-id="${paper.id}"`));
+  }
+  assert.match(main.replace(/<!--.*?-->/g, ""), /63 publications · 2 other entries/);
+  const magazine = catalog.find((paper) => paper.id === "hwang-2021-forget-jpeg");
+  assert.deepEqual(magazine.authors, ["Irena Hwang", "Shubham Chandak", "Kedar Tatwawadi", "Tsachy Weissman"]);
+  assert.equal(magazine.date, "2021-10-06");
+  assert.match(publicationBibTeX(magazine), /^@article/);
+  assert.match(publicationBibTeX(magazine), /journal = \{IEEE Spectrum\}/);
+  const abstract = catalog.find((paper) => paper.id === "choi-2026-damop-quantum-sensing");
+  assert.equal(abstract.authors.length, 15);
+  assert.equal(abstract.date, "2026-06-02");
+  assert.match(abstract.note, /presented by Joonhee Choi/);
+  assert.match(publicationBibTeX(abstract), /^@misc/);
+  assert.match(publicationBibTeX(abstract), /Meeting abstract/);
+  assert.ok(!catalog.some((paper) => paper.doi === "10.1093/bioinformatics/btaa1017"));
+});
+
+test("workshop credits stay attached to existing papers with traceable metadata", () => {
+  const papers = catalog.filter((paper) => paper.appearances?.length);
+  assert.equal(papers.length, 5);
+  assert.equal(papers.flatMap((paper) => paper.appearances).length, 7);
+  for (const paper of papers) {
+    for (const appearance of paper.appearances) {
+      assert.ok(appearance.label && appearance.venue && appearance.year && appearance.href);
+      assert.ok(appearance.sources.length);
+      assert.ok(appearance.href.startsWith("https://"));
+      for (const name of appearance.equalContribution ?? []) assert.ok(appearance.authors.includes(name));
+      assert.match(publicationBibTeX(paper), new RegExp(String(appearance.year)));
+    }
+  }
+  const lota = catalog.find((paper) => paper.arxiv === "2406.16797");
+  assert.match(lota.appearances[0].venue, /WANT.*ICML/);
+  assert.match(lota.appearances[0].note, /Best Paper Award; oral presentation/);
+  assert.match(lota.appearances[1].venue, /ES-FoMo.*ICML/);
+  const sparse = catalog.find((paper) => paper.id === "isik-2023-sparse-random-networks");
+  assert.deepEqual(sparse.appearances[0].authors.slice(0, 2), ["Francesco Pase", "Berivan Isik"]);
+  assert.match(main.replace(/<!--.*?-->/g, ""), /Francesco Pase\*, Berivan Isik\*, Deniz Gündüz/);
+  assert.match(publicationBibTeX(sparse), /non-archival workshop version/);
+  assert.match(main, /Spotlight talk/);
+  assert.match(main, /Theory and Practice of Differential Privacy/);
+  assert.match(main, /Leveraging Side Information for Communication-Efficient Federated Learning/);
+  const nano = catalog.find((paper) => paper.doi === "10.1038/s41598-023-29267-8");
+  assert.equal(nano.relatedLinks[0].href, "https://doi.org/10.1101/2021.06.09.447198");
 });
 
 test("published papers and extended journal versions remain distinct without duplicate preprints", () => {

@@ -52,12 +52,17 @@ Student research descriptions are currently blank in `people.phd[].detail` and
 will appear automatically when filled in. All Google Scholar links are labeled
 "Scholar"; entries without a confirmed profile retain their Scholar author-search URL.
 
-Publication metadata is kept in the `publications` array in the same file. The
-archive groups selected work by year, currently back to 2022. Venue corrections
-use publisher records, including the Royal Society article DOI
-`10.1098/rsta.2024.0509` and LZMidi's ISIT DOI `10.1109/ISIT63088.2025.11195229`.
+Publication metadata is kept in `app/publications/publications.json`. The archive
+covers 2021 onward and groups full citations newest first within each year.
+Workshop credits belong in a paper's `appearances` array, with their own sources
+and author order where necessary; they do not create duplicate research records.
+Magazine articles and meeting abstracts are labeled explicitly and shown in the
+expandable **Other writing and presentations** section. Both search and the
+downloadable BibTeX include these records and the workshop metadata.
+The original, externally cited KSG v1 PDF must not be replaced or renamed; its
+arXiv update stays a separately labeled related version.
 Group announcements are maintained in `app/news/page.tsx`.
-Homepage selections and their full citations are in `app/minimal-home.tsx`.
-The headline uses locally hosted Baskervville, navigation and body copy use
-Source Sans 3, and the motto uses Newsreader italic. Font licenses are included
-in `public/fonts/`.
+Homepage selections and descriptions are in `app/selected-work.ts`; full citations
+come from the publication catalog and are rendered by `app/minimal-home.tsx`.
+The headline and italic motto use locally hosted Baskervville; navigation and
+body copy use Source Sans 3. Font licenses are included in `public/fonts/`.

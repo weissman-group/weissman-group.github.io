@@ -1,5 +1,98 @@
 [
   {
+    "id": "choi-2026-damop-quantum-sensing",
+    "title": "Quantum sensing with a spin ensemble in a van der Waals material",
+    "authors": [
+      "Joonhee Choi",
+      "Souvik Biswas",
+      "Giovanni Scuri",
+      "Noah Huffman",
+      "Eric Rosenthal",
+      "Ruotian Gong",
+      "Thomas Poirier",
+      "Xingyu Gao",
+      "Sumukh Vaidya",
+      "Abigail Stein",
+      "Tsachy Weissman",
+      "James Edgar",
+      "Tongcang Li",
+      "Chong Zu",
+      "Jelena Vuckovic"
+    ],
+    "venue": "57th Annual Meeting of the APS Division of Atomic, Molecular and Optical Physics (DAMOP)",
+    "year": 2026,
+    "type": "abstract",
+    "href": "https://meetings-archive.aps.org/damop/2026/c04/1/",
+    "note": "Invited presentation C04.1; presented by Joonhee Choi",
+    "date": "2026-06-02",
+    "dateBasis": "conference",
+    "dateSource": "https://meetings-archive.aps.org/damop/2026/c04/1/",
+    "sources": [
+      "https://meetings-archive.aps.org/damop/2026/c04/1/"
+    ]
+  },
+  {
+    "id": "lee-2023-pan-conserved-segment-tags",
+    "title": "Pan-conserved segment tags identify ultra-conserved sequences across assemblies in the human pangenome",
+    "authors": [
+      "HoJoon Lee",
+      "Stephanie U. Greer",
+      "Dmitri S. Pavlichin",
+      "Bo Zhou",
+      "Alexander E. Urban",
+      "Tsachy Weissman",
+      "Human Pangenome Reference Consortium",
+      "Hanlee P. Ji"
+    ],
+    "corporateAuthors": [
+      "Human Pangenome Reference Consortium"
+    ],
+    "venue": "Cell Reports Methods",
+    "volume": "3",
+    "issue": "8",
+    "articleNumber": "100543",
+    "year": 2023,
+    "type": "journal",
+    "href": "https://doi.org/10.1016/j.crmeth.2023.100543",
+    "doi": "10.1016/j.crmeth.2023.100543",
+    "relatedLinks": [
+      {
+        "label": "Related 2022 preprint",
+        "href": "https://doi.org/10.1101/2022.10.06.511239"
+      }
+    ],
+    "date": "2023-08-02",
+    "dateBasis": "journal",
+    "dateSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10475782/",
+    "sources": [
+      "https://doi.org/10.1016/j.crmeth.2023.100543",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10475782/",
+      "https://pubmed.ncbi.nlm.nih.gov/37671027/"
+    ]
+  },
+  {
+    "id": "hwang-2021-forget-jpeg",
+    "title": "Forget JPEG, How Would a Person Compress a Picture?",
+    "authors": [
+      "Irena Hwang",
+      "Shubham Chandak",
+      "Kedar Tatwawadi",
+      "Tsachy Weissman"
+    ],
+    "venue": "IEEE Spectrum",
+    "year": 2021,
+    "type": "magazine",
+    "href": "https://spectrum.ieee.org/forget-jpeg-how-would-a-person-compress-a-picture",
+    "date": "2021-10-06",
+    "dateBasis": "publication",
+    "dateSource": "https://spectrum.ieee.org/forget-jpeg-how-would-a-person-compress-a-picture",
+    "sources": [
+      "https://spectrum.ieee.org/forget-jpeg-how-would-a-person-compress-a-picture",
+      "https://web.stanford.edu/~tsachy/publications11.4.21.pdf",
+      "https://shubhamchandak94.github.io/publications/"
+    ]
+  },
+  {
     "id": "deng-2026-2611-07506",
     "title": "Memory Fit: Architectural Support for Page Placement by Learning Models of Good Behavior",
     "authors": [
@@ -582,8 +675,9 @@
     "href": "https://papers.nips.cc/paper_files/paper/2025/hash/1021014b8c5a9008fc245736a1b73d7e-Abstract-Conference.html",
     "doi": "10.52202/085713-0364",
     "volume": "38",
-    "pages": "12074–12129",
+    "pages": "10860–10915",
     "sources": [
+      "https://papers.nips.cc/paper_files/paper/2025/hash/1021014b8c5a9008fc245736a1b73d7e-Abstract-Conference.html",
       "https://api.crossref.org/works/10.52202/085713-0364",
       "https://doi.org/10.52202/085713-0364",
       "https://arxiv.org/abs/2505.05082"
@@ -615,8 +709,9 @@
     "href": "https://papers.nips.cc/paper_files/paper/2025/hash/ddaec864ba433e8889ab08dcf5c26e55-Abstract-Conference.html",
     "doi": "10.52202/085713-5044",
     "volume": "38",
-    "pages": "167482–167504",
+    "pages": "150862–150884",
     "sources": [
+      "https://papers.nips.cc/paper_files/paper/2025/hash/ddaec864ba433e8889ab08dcf5c26e55-Abstract-Conference.html",
       "https://api.crossref.org/works/10.52202/085713-5044",
       "https://doi.org/10.52202/085713-5044",
       "https://arxiv.org/abs/2505.19481"
@@ -867,7 +962,32 @@
     ],
     "date": "2024-06-24",
     "dateBasis": "preprint",
-    "dateSource": "https://arxiv.org/abs/2406.16797"
+    "dateSource": "https://arxiv.org/abs/2406.16797",
+    "appearances": [
+      {
+        "label": "Workshop version",
+        "venue": "Workshop on Advancing Neural Network Training (WANT), ICML",
+        "year": 2024,
+        "href": "https://openreview.net/forum?id=qD2eFNvtw4",
+        "note": "Best Paper Award; oral presentation",
+        "sources": [
+          "https://openreview.net/pdf?id=qD2eFNvtw4",
+          "https://sites.google.com/view/berivanisik/publications",
+          "https://kiddyboots216.github.io/data/CV_Aug2026.pdf"
+        ]
+      },
+      {
+        "label": "Workshop version",
+        "venue": "Workshop on Efficient Systems for Foundation Models (ES-FoMo), ICML",
+        "year": 2024,
+        "href": "https://openreview.net/forum?id=rwUiAeI1ga",
+        "note": "Oral presentation",
+        "sources": [
+          "https://sites.google.com/view/berivanisik/publications",
+          "https://openreview.net/forum?id=rwUiAeI1ga"
+        ]
+      }
+    ]
   },
   {
     "id": "hellstrom-2024-histogram",
@@ -922,7 +1042,19 @@
     ],
     "date": "2024-05-02",
     "dateBasis": "conference",
-    "dateSource": "https://proceedings.mlr.press/v238/isik24a.html"
+    "dateSource": "https://proceedings.mlr.press/v238/isik24a.html",
+    "appearances": [
+      {
+        "label": "Earlier workshop version",
+        "title": "Leveraging Side Information for Communication-Efficient Federated Learning",
+        "venue": "Workshop on Federated Learning and Analytics, ICML",
+        "year": 2023,
+        "href": "https://arxiv.org/abs/2306.12625",
+        "sources": [
+          "https://ai.stanford.edu/blog/icml-2023/"
+        ]
+      }
+    ]
   },
   {
     "id": "huffman-2024-2401-11088",
@@ -969,7 +1101,28 @@
     "arxiv": "2306.04924",
     "date": "2023-12-10",
     "dateBasis": "conference",
-    "dateSource": "https://neurips.cc/Conferences/2023/CallForPapers"
+    "dateSource": "https://neurips.cc/Conferences/2023/CallForPapers",
+    "appearances": [
+      {
+        "label": "Preliminary presentation",
+        "venue": "Theory and Practice of Differential Privacy (TPDP) Workshop",
+        "year": 2023,
+        "href": "https://sites.google.com/view/berivanisik/",
+        "sources": [
+          "https://sites.google.com/view/berivanisik/"
+        ]
+      },
+      {
+        "label": "Workshop version",
+        "title": "Exact Optimality in Communication-Privacy-Utility Tradeoffs",
+        "venue": "Workshop on Federated Learning and Analytics in Practice, ICML",
+        "year": 2023,
+        "href": "https://arxiv.org/abs/2306.04924",
+        "sources": [
+          "https://ai.stanford.edu/blog/icml-2023/"
+        ]
+      }
+    ]
   },
   {
     "id": "weissman-2023-towardtextualtransformcoding",
@@ -1080,7 +1233,33 @@
     ],
     "date": "2023-05-01",
     "dateBasis": "conference",
-    "dateSource": "https://iclr.cc/Conferences/2023"
+    "dateSource": "https://iclr.cc/Conferences/2023",
+    "appearances": [
+      {
+        "label": "Earlier non-archival workshop version",
+        "title": "Efficient Federated Random Subnetwork Training",
+        "authors": [
+          "Francesco Pase",
+          "Berivan Isik",
+          "Deniz Gündüz",
+          "Tsachy Weissman",
+          "Michele Zorzi"
+        ],
+        "equalContribution": [
+          "Francesco Pase",
+          "Berivan Isik"
+        ],
+        "venue": "Workshop on Federated Learning: Recent Advances and New Challenges, NeurIPS",
+        "year": 2022,
+        "href": "https://openreview.net/pdf?id=YZIVv_37y2z",
+        "note": "Oral presentation",
+        "sources": [
+          "https://federated-learning.org/fl-neurips-2022/",
+          "https://openreview.net/pdf?id=YZIVv_37y2z",
+          "https://sites.google.com/view/berivanisik/"
+        ]
+      }
+    ]
   },
   {
     "id": "barrett-2023-txt2vidwebwebbasedtexttovideovideoconferencing",
@@ -1131,7 +1310,13 @@
     ],
     "date": "2023-02-06",
     "dateBasis": "journal",
-    "dateSource": "https://api.crossref.org/works/10.1038/s41598-023-29267-8"
+    "dateSource": "https://api.crossref.org/works/10.1038/s41598-023-29267-8",
+    "relatedLinks": [
+      {
+        "label": "Earlier preprint: NanoSpring (2021)",
+        "href": "https://doi.org/10.1101/2021.06.09.447198"
+      }
+    ]
   },
   {
     "id": "tandon-2023-txt2vidultralowbitratecompressionoftalkinghead",
@@ -1292,7 +1477,13 @@
     ],
     "date": "2022-10-07",
     "dateBasis": "preprint",
-    "dateSource": "https://api.crossref.org/works/10.1101/2022.10.06.511239"
+    "dateSource": "https://api.crossref.org/works/10.1101/2022.10.06.511239",
+    "relatedLinks": [
+      {
+        "label": "Related journal article (2023)",
+        "href": "https://doi.org/10.1016/j.crmeth.2023.100543"
+      }
+    ]
   },
   {
     "id": "pergament-2022-aninteractiveannotationtoolforperceptualvideoc",
@@ -1489,7 +1680,19 @@
     ],
     "date": "2022-03-28",
     "dateBasis": "conference",
-    "dateSource": "https://proceedings.mlr.press/v151/isik22a.html"
+    "dateSource": "https://proceedings.mlr.press/v151/isik22a.html",
+    "appearances": [
+      {
+        "label": "Preliminary presentation",
+        "venue": "Sparsity in Neural Networks Workshop",
+        "year": 2021,
+        "href": "https://sites.google.com/view/berivanisik/",
+        "note": "Spotlight talk",
+        "sources": [
+          "https://sites.google.com/view/berivanisik/"
+        ]
+      }
+    ]
   },
   {
     "id": "zhang-2022-classificationandclusteringofrnacrosslinkligat",

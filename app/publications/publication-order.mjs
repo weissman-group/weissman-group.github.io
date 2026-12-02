@@ -3,6 +3,11 @@
  *   relatedVersions?: {date?: string}[]}} DatedPublication
  */
 
+/** @param {{type?: string}} paper */
+export function isOtherWriting(paper) {
+  return paper.type === "magazine" || paper.type === "abstract";
+}
+
 /** @param {DatedPublication} paper */
 export function publicationSortDate(paper) {
   // Preserve partial precision: YYYY and YYYY-MM never pretend to specify a day.

@@ -3,8 +3,8 @@
 import { publicationMonth, sortPublications } from "../app/publications/publication-order.mjs";
 const tex = (value) => String(value).replace(/[&#%_]/g, (character) => "\\" + character);
 const bibType = {
-  journal: "article", editorial: "article", conference: "inproceedings",
-  preprint: "misc", blog: "misc", book: "book", chapter: "incollection",
+  journal: "article", editorial: "article", magazine: "article", conference: "inproceedings",
+  preprint: "misc", blog: "misc", book: "book", chapter: "incollection", abstract: "misc",
 };
 
 export function publicationBibTeX(paper) {
@@ -16,10 +16,11 @@ export function publicationBibTeX(paper) {
     ["title", "{" + tex(paper.title) + "}"],
     ["year", String(paper.year)],
   ];
-  if (["journal", "editorial"].includes(paper.type)) fields.push(["journal", tex(paper.venue)]);
+  if (["journal", "editorial", "magazine"].includes(paper.type)) fields.push(["journal", tex(paper.venue)]);
   if (["conference", "chapter"].includes(paper.type)) fields.push(["booktitle", tex(paper.venue)]);
   if (paper.type === "preprint") fields.push(["howpublished", paper.venue === "Preprint" ? "Preprint" : "Preprint (" + tex(paper.venue) + ")"]);
   if (paper.type === "blog") fields.push(["howpublished", "Research blog"]);
+  if (paper.type === "abstract") fields.push(["howpublished", tex(paper.venue)]);
   for (const field of ["volume", "series", "publisher", "doi", "version", "date"]) {
     if (paper[field]) fields.push([field, tex(paper[field])]);
   }
@@ -31,9 +32,19 @@ export function publicationBibTeX(paper) {
   if (month) fields.push(["month", tex(month)]);
   if (paper.arxiv) fields.push(["archivePrefix", "arXiv"], ["eprint", paper.arxiv]);
   const notes = [];
+  if (paper.type === "magazine") notes.push("Magazine article");
+  if (paper.type === "abstract") notes.push("Meeting abstract");
   if (paper.version) notes.push("Group-site manuscript revision " + paper.version);
   if (paper.equalContribution?.length) notes.push(paper.equalContribution.join(" and ") + " contributed equally");
   if (paper.note) notes.push(paper.note);
+  for (const appearance of paper.appearances ?? []) {
+    const title = appearance.title ? appearance.title + ", " : "";
+    const authors = appearance.authors ? appearance.authors.join(", ") + ", " : "";
+    notes.push(appearance.label + ": " + authors + title + appearance.venue + ", " + appearance.year +
+      (appearance.note ? " (" + appearance.note + ")" : "") + "; " + appearance.href);
+    if (appearance.equalContribution?.length) notes.push(appearance.equalContribution.join(" and ") + " contributed equally to that version");
+  }
+  for (const link of paper.relatedLinks ?? []) notes.push(link.label + ": " + link.href);
   if (notes.length) fields.push(["note", tex(notes.join(". "))]);
   const href = paper.href.startsWith("/") ? "https://weissman-group.github.io" + paper.href : paper.href;
   fields.push(["url", tex(href)]);

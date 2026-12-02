@@ -10,6 +10,18 @@ export type RelatedPublicationVersion = {
   date?: string;
 };
 
+export type PublicationAppearance = {
+  label: string;
+  title?: string;
+  authors?: string[];
+  equalContribution?: string[];
+  venue: string;
+  year: number;
+  href: string;
+  note?: string;
+  sources: string[];
+};
+
 export type PublicationRecord = {
   id: string;
   title: string;
@@ -19,7 +31,7 @@ export type PublicationRecord = {
   date: string;
   dateBasis: "journal" | "conference" | "preprint" | "publication";
   dateSource: string;
-  type: "journal" | "conference" | "preprint" | "blog" | "book" | "chapter" | "editorial";
+  type: "journal" | "conference" | "preprint" | "blog" | "book" | "chapter" | "editorial" | "magazine" | "abstract";
   href: string;
   doi?: string;
   arxiv?: string;
@@ -37,6 +49,8 @@ export type PublicationRecord = {
   bib?: string;
   version?: string;
   relatedVersions?: RelatedPublicationVersion[];
+  relatedLinks?: { label: string; href: string }[];
+  appearances?: PublicationAppearance[];
   note?: string;
   equalContribution?: string[];
   sources: string[];
@@ -46,7 +60,7 @@ export type PublicationRecord = {
 // the downloadable bibliography. Keep author order exactly as on each paper.
 export const publicationCatalog: PublicationRecord[] = sortPublications(catalog as PublicationRecord[]);
 
-export function formatAuthors(paper: PublicationRecord, markEqualContribution = true) {
+export function formatAuthors(paper: Pick<PublicationRecord, "authors" | "equalContribution" | "authorRole">, markEqualContribution = true) {
   const names = paper.authors.map((name) =>
     name + (markEqualContribution && paper.equalContribution?.includes(name) ? "*" : "")
   );

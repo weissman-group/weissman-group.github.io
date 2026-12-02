@@ -43,18 +43,13 @@ const highlights: SelectedWork[] = [
     finding: "A fully discrete Poisson diffusion model with an exact relationship between its reconstruction loss and data likelihood.",
   },
   {
-    publication: {
-      ...publication("kang-2025-winfastorloseslowbalancingspeedandaccuracyinla"),
-      // Use publisher pagination here while the catalog audit awaits approval.
-      // Source: the linked NeurIPS proceedings page's citation metadata.
-      pages: "150862–150884",
-    },
+    publication: publication("kang-2025-winfastorloseslowbalancingspeedandaccuracyinla"),
     finding: "Adaptively trading off speed and accuracy when using LLM-based models for time-sensitive tasks.",
     links: [{ label: "Interactive benchmark", href: "https://www.competitive-agent.com/" }],
   },
   {
     publication: publication("gorle-2026-compressionmeetssamplinglz78spaforefficientsym"),
-    finding: "Universal compression provides a lightweight model for generating symbolic music on standard CPUs.",
+    finding: "Universal compression provides a lightweight CPU-friendly framework for symbolic music generation.",
     links: [{ label: "Earlier version: LZMidi (ISIT 2025)", href: earlierMusic.href }],
   },
   {

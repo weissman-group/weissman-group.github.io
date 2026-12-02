@@ -63,6 +63,7 @@ test("music leads with the ICASSP 2026 paper and links the earlier ISIT 2025 ver
   const { content, date } = entry("gorle-2026-compressionmeetssamplinglz78spaforefficientsym");
   assert.equal(date, "2026-05-03");
   assert.match(content, /Compression meets Sampling: LZ78-SPA for Efficient Symbolic Music Generation/);
+  assert.match(content, /Universal compression provides a lightweight CPU-friendly framework for symbolic music generation\./);
   assert.match(content, /Abhiram Gorle, Connor Ding, Sagnik Bhattacharya, Amit Kumar Singh Yadav, and Tsachy Weissman/);
   assert.match(content, /IEEE International Conference on Acoustics, Speech and Signal Processing \(ICASSP\)/);
   assert.match(content, /pp\. 14802–14806, May 2026/);
