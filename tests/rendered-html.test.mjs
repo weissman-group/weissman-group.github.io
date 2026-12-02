@@ -136,7 +136,7 @@ test("exports the finished homepage", async () => {
   assert.ok(selectedWork);
   assert.doesNotMatch(selectedWork, /et al\.|Chandak et|Ding et/);
   assert.match(selectedWork, /pp\. 2674–2676/);
-  assert.equal((selectedWork.match(/class="home-work-item"/g) || []).length, 9);
+  assert.equal((selectedWork.match(/class="home-work-item"/g) || []).length, 10);
   const pangenome = [...selectedWork.matchAll(/<li class="home-work-item">([\s\S]*?)<\/li>/g)]
     .find(([, item]) => item.includes("The Human Pangenome Project"))?.[1];
   assert.ok(pangenome);

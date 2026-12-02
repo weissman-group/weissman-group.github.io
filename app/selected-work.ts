@@ -18,8 +18,8 @@ const pangenome = publication("wang-2022-human-pangenome-project");
 const earlierMusic = publication("ding-2025-lzmidicompressionbasedsymbolicmusicgeneration");
 const earlierProbabilityModels = publication("sagan-2025-afamilyoflz78baseduniversalsequentialprobabili");
 
-// Keep citation metadata in the Publications catalog. Only editorial summaries
-// and the historical SPRING exception to the 2021-onward archive live here.
+// Keep citation metadata in the Publications catalog. Editorial summaries and
+// the historical SPRING exception to the 2021-onward archive live here.
 const highlights: SelectedWork[] = [
   {
     publication: publication("omri-2026-gaussianvision"),
@@ -41,6 +41,16 @@ const highlights: SelectedWork[] = [
   {
     publication: publication("bhattacharya-2025-itdpdminformationtheoreticdiscretepoissondiffu"),
     finding: "A fully discrete Poisson diffusion model with an exact relationship between its reconstruction loss and data likelihood.",
+  },
+  {
+    publication: {
+      ...publication("kang-2025-winfastorloseslowbalancingspeedandaccuracyinla"),
+      // Use publisher pagination here while the catalog audit awaits approval.
+      // Source: the linked NeurIPS proceedings page's citation metadata.
+      pages: "150862–150884",
+    },
+    finding: "Adaptively trading off speed and accuracy when using LLM-based models for time-sensitive tasks.",
+    links: [{ label: "Interactive benchmark", href: "https://www.competitive-agent.com/" }],
   },
   {
     publication: publication("gorle-2026-compressionmeetssamplinglz78spaforefficientsym"),

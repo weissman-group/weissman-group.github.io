@@ -17,7 +17,7 @@ const entry = (id) => {
 test("selected work stays collapsed and is newest first by publication or conference date", () => {
   assert.match(section, /^<details class="home-work">/);
   assert.match(section, /<h2>Some selected work<\/h2>/);
-  assert.equal(entries.length, 9);
+  assert.equal(entries.length, 10);
   const dates = entries.map((paper) => paper.date);
   assert.deepEqual(dates, [...dates].sort().reverse());
   assert.equal(entries.at(-1).id, "chandak-2019-spring");
@@ -46,6 +46,17 @@ test("Agent Memory is cited as IISWC 2026, not as a preprint", () => {
   assert.match(content, /href="https:\/\/doi\.org\/10\.1109\/iiswc71020\.2026\.00040"/);
   assert.match(content, /href="https:\/\/arxiv\.org\/abs\/2606\.06448"/);
   assert.doesNotMatch(content, /Preprint/);
+});
+
+test("Win Fast or Lose Slow is selected with its NeurIPS citation and interactive benchmark", () => {
+  const { content, date } = entry("kang-2025-winfastorloseslowbalancingspeedandaccuracyinla");
+  assert.equal(date, "2025-12-02");
+  assert.match(content, /Win Fast or Lose Slow: Balancing Speed and Accuracy in Latency-Sensitive Decisions of LLMs/);
+  assert.match(content, /Hao Kang, Qingru Zhang, Han Cai, Weiyuan Xu, Tushar Krishna, Yilun Du, and Tsachy Weissman/);
+  assert.match(content, /Neural Information Processing Systems \(NeurIPS\)/);
+  assert.match(content, /pp\. 150862–150884/);
+  assert.doesNotMatch(content, /167482–167504/);
+  assert.match(content, /href="https:\/\/www\.competitive-agent\.com\/">Interactive benchmark/);
 });
 
 test("music leads with the ICASSP 2026 paper and links the earlier ISIT 2025 version", () => {
