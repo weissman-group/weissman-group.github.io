@@ -151,7 +151,7 @@ export const people = {
     {
       name: "Yasmine Omri",
       detail: "",
-      href: "https://tambelab.stanford.edu/people/yasmine-omri",
+      href: "https://www.linkedin.com/in/yasmine-omri-3139241bb/",
       scholar: scholarSearch("Yasmine Omri"),
       image: "/people/yasmine-omri.jpg",
     },

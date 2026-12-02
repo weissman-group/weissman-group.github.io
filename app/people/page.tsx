@@ -1,6 +1,7 @@
 import { pageMetadata } from "../page-metadata";
 import { PageHeader, PeopleGrid } from "../site-components";
 import { formerPeople, people } from "../site-data";
+import "../reading-pages.css";
 
 export const metadata = pageMetadata(
   "People",
@@ -12,7 +13,7 @@ export const dynamic = "force-static";
 
 export default function PeoplePage() {
   return (
-    <main id="main-content">
+    <main id="main-content" className="people-reading-page">
       <PageHeader
         compact
         title="People"
@@ -20,7 +21,7 @@ export default function PeoplePage() {
       />
 
       <div className="content-section people-page">
-        <section className="pi-profile-minimal">
+        <section className="pi-profile-minimal" aria-labelledby="tsachy-weissman">
           <a
             className="pi-portrait"
             href="https://profiles.stanford.edu/itschak-weissman"
@@ -32,36 +33,53 @@ export default function PeoplePage() {
           </a>
           <div className="pi-copy">
             <p className="people-label">Principal investigator</p>
-            <h2>Tsachy Weissman</h2>
+            <h2 id="tsachy-weissman">Tsachy Weissman</h2>
             <p className="pi-title">
               Robert and Barbara Kleist Professor in the School of Engineering
             </p>
-            <p>
-              Tsachy Weissman is Professor of Electrical Engineering at
-              Stanford and founding director of the Stanford Compression
-              Forum. He studies the science of information, with applications
-              across genomics, neuroscience, learning, and technology.
+            <p className="pi-department">
+              Department of Electrical Engineering, Stanford University
             </p>
-            <p>
-              <a className="text-link" href="https://profiles.stanford.edu/itschak-weissman">
-                Stanford profile ↗
+            <p className="pi-biography">
+              Tsachy&apos;s research focuses on Information Theory, Data
+              Compression and Communications, Statistical Signal Processing,
+              Machine Learning, the interplay between them, and their
+              applications, with recent focus on applications to genomic data
+              compression and processing.&#8239;He is inventor of several patents and
+              involved in several companies as member of the technical board.
+              IEEE fellow, he serves on the board of governors of the information
+              theory society as well as the editorial boards of the Transactions
+              on Information Theory and Foundations and Trends in Communications
+              and Information Theory. He is founding Director of the Stanford
+              Compression Forum.
+            </p>
+            <p className="pi-links">
+              <a href="https://profiles.stanford.edu/itschak-weissman">
+                Stanford profile
               </a>
               {" · "}
-              <a className="text-link" href="https://scholar.google.com/citations?user=nTiSnwUAAAAJ&hl=en">
-                Google Scholar ↗
+              <a href="https://scholar.google.com/citations?user=nTiSnwUAAAAJ&hl=en">
+                Google Scholar
               </a>
             </p>
+            <section className="selected-honors" aria-labelledby="recognition-title">
+              <h3 id="recognition-title">Selected honors</h3>
+              <ul>
+                <li>
+                  <time dateTime="2012">2012</time>
+                  <p>Elected Fellow of IEEE.</p>
+                </li>
+                <li>
+                  <time dateTime="2006">2006</time>
+                  <p>
+                    IEEE Communications Society and Information Theory Society
+                    Joint Paper Award, shared with his coauthors for{" "}
+                    <cite>Universal Discrete Denoising: Known Channel</cite>.
+                  </p>
+                </li>
+              </ul>
+            </section>
           </div>
-        </section>
-
-        <section className="recognition-section" aria-labelledby="recognition-title">
-          <h2 id="recognition-title">Leadership and recognition</h2>
-          <ol className="recognition-list">
-            <li><span>01</span><p>Robert and Barbara Kleist Professor in the School of Engineering</p></li>
-            <li><span>02</span><p>IEEE Fellow</p></li>
-            <li><span>03</span><p>Founding Director of the Stanford Compression Forum</p></li>
-            <li><span>04</span><p>Recipient of research and teaching distinctions, including best-paper awards from the IEEE Information Theory and Communications Societies</p></li>
-          </ol>
         </section>
 
         <section className="roster-section" aria-labelledby="current-members">
@@ -100,6 +118,9 @@ export default function PeoplePage() {
             ))}
           </div>
         </section>
+        <p className="reading-updated">
+          Last updated <time dateTime="2026-12-02">December 2, 2026</time>.
+        </p>
       </div>
     </main>
   );

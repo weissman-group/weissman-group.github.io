@@ -1,5 +1,5 @@
 import { pageMetadata } from "../page-metadata";
-import { PageHeader } from "../site-components";
+import "../reading-pages.css";
 
 export const metadata = pageMetadata(
   "News",
@@ -78,19 +78,12 @@ const newsItems: NewsItem[] = [
 
 export default function NewsPage() {
   return (
-    <main id="main-content">
-      <PageHeader
-        compact
-        title="News"
-        description="Updates about group members, awards, talks, internships, and new work."
-      />
+    <main id="main-content" className="updates-reading-page">
+      <header className="reading-page-heading">
+        <h1 id="group-updates">Group updates</h1>
+      </header>
 
       <section className="content-section editorial-page">
-        <div className="editorial-intro">
-          <h2>Group updates</h2>
-          <p>Short announcements from across the Weissman Research Group.</p>
-        </div>
-
         {newsItems.length > 0 ? (
           <div className="editorial-list">
             {newsItems.map((item, index) => {
@@ -126,6 +119,9 @@ export default function NewsPage() {
             <p>No announcements have been posted yet.</p>
           </div>
         )}
+        <p className="reading-updated">
+          Last updated <time dateTime="2026-12-02">December 2, 2026</time>.
+        </p>
       </section>
     </main>
   );

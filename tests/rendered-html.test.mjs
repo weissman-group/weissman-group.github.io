@@ -199,9 +199,9 @@ test("renders the reconciled people directory", async () => {
   assert.match(html, /Divija Hasteer/);
   assert.doesNotMatch(html, /Atindra Jha|MS students|Undergraduate researchers/i);
   assert.match(html, /<img[^>]+alt="Tsachy Weissman"/i);
-  assert.match(html, /Leadership and recognition/);
-  assert.match(html, /IEEE Fellow/);
-  assert.match(html, /Founding Director of the Stanford Compression Forum/);
+  assert.match(html, /Selected honors/);
+  assert.match(html, /Elected Fellow of IEEE/);
+  assert.match(html, /He is founding Director of the Stanford Compression Forum/);
   assert.match(html, /Website<!-- --> ↗/);
   assert.match(html, /LinkedIn<!-- --> ↗/);
   assert.match(html, /Scholar(?:<!-- -->)? ↗/);
@@ -316,7 +316,7 @@ test("renders the standalone news, outreach, and media indexes", async () => {
   assert.match(news, /Ann Arbor/);
   assert.match(outreach, /Stanford Compression Forum/);
   assert.match(outreach, /STEM to SHTEM/);
-  assert.match(media, /Selected coverage/);
+  assert.match(media, /Humans compress images better than algorithms/);
   assert.match(media, /A Made-For-TV Compression Algorithm/);
 
   for (const html of [news, outreach, media]) {
