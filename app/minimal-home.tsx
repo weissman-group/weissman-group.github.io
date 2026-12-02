@@ -1,4 +1,12 @@
 import { I3Mark } from "./i3-mark";
+import { formatAuthors, publicationCatalog } from "./publications/publication-data";
+
+const humanPangenomeProject = publicationCatalog.find(
+  (paper) => paper.id === "wang-2022-human-pangenome-project",
+);
+if (!humanPangenomeProject) {
+  throw new Error("The selected Human Pangenome Project citation is missing.");
+}
 
 // Editorial starting point for the preview; full author lists are intentional.
 const selectedWork = [
@@ -57,6 +65,16 @@ const selectedWork = [
     finding: "Universal compression provides a lightweight model for generating symbolic music on standard CPUs.",
   },
   {
+    title: humanPangenomeProject.title,
+    authors: formatAuthors(humanPangenomeProject, false),
+    venue: humanPangenomeProject.venue,
+    details: `vol. ${humanPangenomeProject.volume}, no. ${humanPangenomeProject.issue}, pp. ${humanPangenomeProject.pages}`,
+    year: humanPangenomeProject.year,
+    href: humanPangenomeProject.href,
+    finding: "An international effort to build a more complete human reference genome that better represents global genetic diversity.",
+    collaboration: humanPangenomeProject.note,
+  },
+  {
     title: "SPRING: a next-generation compressor for FASTQ data",
     authors: "Shubham Chandak, Kedar Tatwawadi, Idoia Ochoa, Mikel Hernaez, and Tsachy Weissman",
     venue: "Bioinformatics",
@@ -104,6 +122,7 @@ export default function MinimalHome() {
               <article>
                 <h3><a href={work.href}>{work.title}</a></h3>
                 <p className="home-work-finding">{work.finding}</p>
+                {work.collaboration ? <p className="home-work-meta">{work.collaboration}.</p> : null}
                 <p className="home-work-authors">{work.authors}.</p>
                 <p className="home-work-meta">
                   <cite>{work.venue}</cite>

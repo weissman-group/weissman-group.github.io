@@ -136,6 +136,19 @@ test("exports the finished homepage", async () => {
   assert.ok(selectedWork);
   assert.doesNotMatch(selectedWork, /et al\.|Chandak et|Ding et/);
   assert.match(selectedWork, /pp\. 2674–2676/);
+  assert.equal((selectedWork.match(/class="home-work-item"/g) || []).length, 8);
+  const pangenome = [...selectedWork.matchAll(/<li class="home-work-item">([\s\S]*?)<\/li>/g)]
+    .find(([, item]) => item.includes("The Human Pangenome Project"))?.[1];
+  assert.ok(pangenome);
+  assert.match(pangenome, /href="https:\/\/doi\.org\/10\.1038\/s41586-022-04601-8"/);
+  assert.match(pangenome, /An international effort to build a more complete human reference genome that better represents global genetic diversity\./);
+  assert.match(pangenome, /Human Pangenome Reference Consortium collaboration/);
+  assert.match(pangenome, /Ting Wang, Lucinda Antonacci-Fulton, Kerstin Howe/);
+  assert.match(pangenome, /Tsachy Weissman, Paul Flicek/);
+  assert.match(pangenome, /David Haussler, and Human Pangenome Reference Consortium/);
+  assert.match(pangenome, /<cite>Nature<\/cite>/);
+  assert.match(pangenome, /vol\. 604, no\. 7906, pp\. 437–446/);
+  assert.match(pangenome, /2022/);
   assert.match(html, /Information/);
   assert.match(html, /Intelligence/);
   assert.match(html, /Inference/);

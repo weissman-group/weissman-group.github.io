@@ -24,7 +24,7 @@ export default function PublicationsPage() {
             <a href="https://scholar.google.com/citations?user=nTiSnwUAAAAJ&hl=en">Google Scholar</a>
             {" · "}<a href="https://dblp.org/pid/34/2720.html">DBLP</a>.
           </p>
-          <p>Last updated <time dateTime="2026-12-01">December 1, 2026</time>.</p>
+          <p>Last updated <time dateTime="2026-12-02">December 2, 2026</time>.</p>
         </div>
       </div>
     </main>

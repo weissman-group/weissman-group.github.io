@@ -53,6 +53,34 @@ test("ItDPDM preserves both first authors and the equal-contribution markers", (
   assert.match(paper.venue, /Neural Information Processing Systems/);
 });
 
+test("the Human Pangenome Project has the complete author list and consortium credit", async () => {
+  const paper = catalog.find((item) => item.id === "wang-2022-human-pangenome-project");
+  assert.ok(paper);
+  assert.equal(paper.title, "The Human Pangenome Project: a global resource to map genomic diversity");
+  assert.equal(paper.authors.length, 39);
+  assert.equal(paper.authors[0], "Ting Wang");
+  assert.equal(paper.authors[29], "Tsachy Weissman");
+  assert.equal(paper.authors.at(-1), "Human Pangenome Reference Consortium");
+  assert.deepEqual(paper.corporateAuthors, ["Human Pangenome Reference Consortium"]);
+  assert.equal(paper.venue, "Nature");
+  assert.equal(paper.volume, "604");
+  assert.equal(paper.issue, "7906");
+  assert.equal(paper.pages, "437–446");
+  assert.equal(paper.doi, "10.1038/s41586-022-04601-8");
+  assert.equal(paper.date, "2022-04-20");
+  assert.equal(paper.dateBasis, "journal");
+  assert.equal(paper.note, "Human Pangenome Reference Consortium collaboration");
+  const row = main.match(new RegExp('<li[^>]+id="' + paper.id + '"[\\s\\S]*?<\\/li>'))?.[0];
+  assert.ok(row);
+  for (const name of paper.authors) assert.ok(row.includes(name), name);
+  assert.match(row, /Human Pangenome Reference Consortium collaboration/);
+  const bib = publicationBibTeX(paper);
+  assert.match(bib, /and \{Human Pangenome Reference Consortium\}/);
+  assert.match(bib, /pages = \{437--446\}/);
+  const bibliography = await readFile(new URL("papers/publications-2021-onward.bib", output), "utf8");
+  assert.equal(bibliography.split("@article{" + paper.id + ",").length - 1, 1);
+});
+
 test("the added multi-turn LLM paper is an oral workshop paper, not a NeurIPS main-track entry", () => {
   const paper = catalog.find((item) => item.href === "https://openreview.net/forum?id=5gpABTkcUJ");
   assert.ok(paper);
@@ -188,5 +216,5 @@ test("publication formatting is scoped and accessible without changing the appro
   assert.match(css, /@media \(max-width: 700px\)/);
   assert.match(main, /aria-label="Publication years"/);
   assert.match(main, /role="status"/);
-  assert.match(main, /dateTime="2026-12-01"|datetime="2026-12-01"/);
+  assert.match(main, /dateTime="2026-12-02"|datetime="2026-12-02"/);
 });
